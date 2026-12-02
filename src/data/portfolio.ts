@@ -648,6 +648,32 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           { src: "/img/folio/col/iq-diwali.jpg", className: "col-sm-6" },
         ],
       },
+      {
+        isOdd: true,
+        introColumns: [
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              client: "Dabur",
+              project: "Madhukantha Packaging Design",
+            },
+          },
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              details:
+                "Shelf Authority Meets Ayurvedic Heritage. For Dabur Madhukantha, we engineered a packaging system that commands instant retail visibility while honoring traditional botanical trust. By pairing rich golden-honey warmth with crisp typographic hierarchy and vivid botanical illustration, every carton and bottle translates efficacy—Fast & Non-Drowsy Relief—into unmistakable shelf dominance.",
+            },
+          },
+        ],
+        gallery: [
+          { src: "/img/folio/col/dabur-madhukantha-01.webp", className: "col-sm-12" },
+          { src: "/img/folio/col/dabur-madhukantha-02.webp", className: "col-sm-6" },
+          { src: "/img/folio/col/dabur-madhukantha-03.webp", className: "col-sm-6" },
+        ],
+      },
     ],
   },
   social: {
