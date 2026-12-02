@@ -7,6 +7,9 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Meet the Team | Advertising Experts in Navi Mumbai",
   description: "Get to know the creative minds at TwentyPercent Designs. Our team of experts in Mumbai specializes in storytelling, design, and digital strategy.",
+  alternates: {
+    canonical: "/about",
+  },
 };
 
 export default function AboutPage() {

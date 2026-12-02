@@ -6,8 +6,11 @@ import ServicesWorkCTA from "@/components/services/ServicesWorkCTA";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Web Design & Branding Services in Mumbai | TwentyPercent",
+  title: "Web Design & Branding Services in Mumbai",
   description: "Expert web design, branding, SEO, and marketing in Mumbai. TwentyPercent Designs helps businesses maximize their online presence and reach more customers.",
+  alternates: {
+    canonical: "/services",
+  },
 };
 
 export default function ServicesPage() {

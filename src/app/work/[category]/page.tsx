@@ -33,8 +33,11 @@ export async function generateMetadata({
   if (!data) return {};
 
   return {
-    title: `${data.title} Portfolio | TwentyPercent Designs`,
+    title: `${data.title} Portfolio`,
     description: `Check out our ${data.title.toLowerCase()} portfolio. We have worked with some of the best brands in Mumbai and India.`,
+    alternates: {
+      canonical: `/work/${category}`,
+    },
   };
 }
 

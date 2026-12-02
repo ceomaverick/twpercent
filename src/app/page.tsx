@@ -7,8 +7,13 @@ import HomePitchSection from "@/components/home/HomePitchSection";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Effective Advertising Agency in Mumbai | TwentyPercent",
+  title: {
+    absolute: "Effective Advertising Agency in Mumbai | TwentyPercent Designs",
+  },
   description: "Boost your business with TwentyPercent Designs, Mumbai's leading agency for web design, branding, and creative marketing. Achieve maximum results with ease.",
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function Home() {

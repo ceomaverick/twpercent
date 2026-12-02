@@ -14,6 +14,7 @@ const workSans = Work_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://twentypercent.in"),
   title: {
     default: "TwentyPercent | Effective Advertising Agency in Mumbai",
     template: "%s | TwentyPercent Designs",
@@ -29,6 +30,19 @@ export const metadata: Metadata = {
     "Digital Marketing Agency",
     "Effective Advertising India",
   ],
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    url: "https://twentypercent.in",
+    siteName: "TwentyPercent Designs",
+    title: "TwentyPercent | Effective Advertising Agency in Mumbai",
+    description: "TwentyPercent is Mumbai's most effective advertising agency. We specialize in web design, branding, and strategic advertising to maximize your business results.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "TwentyPercent | Effective Advertising Agency in Mumbai",
+    description: "TwentyPercent is Mumbai's most effective advertising agency. We specialize in web design, branding, and strategic advertising to maximize your business results.",
+  },
   icons: {
     icon: "/favicons/favicon.ico",
     apple: "/favicons/apple-touch-icon.png",
@@ -44,9 +58,21 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "AdvertisingAgency",
     "name": "TwentyPercent Designs",
+    "description": "An 80/20 (Pareto Principle) advertising, branding, and web design agency in Navi Mumbai focused on the vital 20% of strategy and design that drives 80% of business growth.",
     "image": "https://twentypercent.in/img/svg/twenty-nav-logo.svg",
     "url": "https://twentypercent.in",
     "telephone": "+918879094014",
+    "areaServed": ["Mumbai", "Navi Mumbai", "Pune", "India"],
+    "knowsAbout": [
+      "Web Design",
+      "Branding & Logo Design",
+      "Brand Strategy",
+      "Search Engine Optimization",
+      "Performance Advertising",
+      "Social Media Marketing",
+      "Graphic Design",
+      "Marketing Collateral"
+    ],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Jui-Kamothe, Sector 7, Kamothe",
