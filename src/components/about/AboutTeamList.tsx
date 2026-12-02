@@ -15,7 +15,7 @@ const AboutTeamList = () => {
         <AboutTeamMember
           name="Priyanka Jadhav"
           role="Art Director"
-          bio="Emotional Engineering. Priyanka is our definitive 'Plan A' for brand resonance. She bridges the gap between pure art and commercial leverage—translating complex brand DNA into high-density visual systems that speak directly to audience intent."
+          bio="Priyanka turns brand strategy into visuals people actually feel. She bridges art and commercial intent, crafting design systems that connect with your audience at first glance."
           imageClass="member-one"
           isReversed={true}
           skills={[
@@ -53,7 +53,7 @@ const AboutTeamList = () => {
         <AboutTeamMember
           name="Snehal Thorat"
           role="Web Developer"
-          bio="Interface Logic. Snehal views code as a high-velocity design asset. He builds digital infrastructure that isn't just stable, but strategically aesthetic—synchronizing backend precision with world-class, retina-ready UI to ensure zero friction in the user journey."
+          bio="Snehal treats code as part of the design. He builds fast, reliable digital platforms where clean backend architecture meets crisp, friction-free interfaces."
           imageClass="member-two"
           isReversed={false}
           skills={[
@@ -91,7 +91,7 @@ const AboutTeamList = () => {
         <AboutTeamMember
           name="Raghu Thomas"
           role="Fashion Photographer"
-          bio="Visual Speculation. Raghu captures the 'European Fresh' perspective that defines TwentyPercent’s boutique status. His lens acts as a strategic filter—isolating high-impact perspectives that elevate standard commercial photography into high-art brand assets."
+          bio="Raghu brings the 'European Fresh' eye that sets TwentyPercent apart. He turns commercial shoots into editorial-grade visuals that elevate how your brand is perceived."
           imageClass="member-four"
           isReversed={true}
           skills={[

@@ -17,8 +17,8 @@ const ServicesWorkCTA = () => {
           <div className="w-full md:w-7/12 px-[15px] mb-[40px] md:mb-0">
             <SharedReveal direction="down" delay={0.2}>
               <h3 className="text-white text-[20px] md:text-[24px] font-[300] uppercase tracking-wide leading-[1.3]">
-                As they always say the work should speak for itself. Check out
-                what our work has to say.{" "}
+                Results speak louder than promises. Explore the work we&apos;ve
+                built for brands like yours.{" "}
               </h3>
             </SharedReveal>
           </div>

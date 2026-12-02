@@ -23,9 +23,9 @@ const ServicesDigitalDesign = () => {
                 </svg>
               </div>
               <p className="text-[17px] leading-[1.7] text-[#444]">
-                Accessibility is the baseline; conversion is the goal. We engineer 
-                high-velocity digital interfaces that transform passive browsers 
-                into active brand advocates across every device.
+                A great interface isn&apos;t just accessible—it converts. We design
+                digital experiences that turn casual visitors into loyal
+                customers on any screen.
               </p>
             </SharedReveal>
           </div>
@@ -45,10 +45,10 @@ const ServicesDigitalDesign = () => {
         
         <div className="flex flex-wrap -mx-[15px] mt-[40px] md:mt-[60px]">
           {[
-            { title: "SOCIAL MEDIA MARKETING", desc: "We move beyond 'likes' to build high-velocity engagement. We identify the 20% of content formats that drive 80% of your audience interaction and brand loyalty." },
-            { title: "WEBSITE DESIGN", desc: "We don't just build sites; we architect digital sales engines. Our designs focus on the high-intent user journey to maximize conversion with minimal friction." },
-            { title: "SEARCH ENGINE OPTIMIZATION", desc: "Dominance over Visibility. We focus on the 20% of high-intent search terms that own 80% of your market's conversion potential, ensuring you move the needle." },
-            { title: "PERFORMANCE ADVERTISING", desc: "Stop wasting budget on broad reach. We engineer surgical Google and Facebook campaigns that target the 20% of high-value prospects responsible for your growth." }
+            { title: "SOCIAL MEDIA MARKETING", desc: "Likes don't pay the bills. We pinpoint the 20% of content formats that drive 80% of your real engagement, reach, and brand loyalty." },
+            { title: "WEBSITE DESIGN", desc: "Your website should be your best salesperson. We design fast, friction-free journeys built around the actions that actually convert." },
+            { title: "SEARCH ENGINE OPTIMIZATION", desc: "Rankings mean nothing without revenue. We target the 20% of high-intent search terms that capture 80% of your market's buying demand." },
+            { title: "PERFORMANCE ADVERTISING", desc: "Stop burning budget on broad reach. We run focused Google and Meta campaigns aimed strictly at the 20% of prospects most likely to buy." }
           ].map((card, i) => (
             <div key={i} className={`w-full md:w-5/12 px-[15px] mb-[40px] ${i % 2 !== 0 ? "md:ml-[16.666%]" : ""}`}>
               <SharedReveal direction={i < 2 ? "down" : "up"} delay={0.4 + i * 0.1}>

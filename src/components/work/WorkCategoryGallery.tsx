@@ -98,6 +98,8 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
                   colW = "w-full";
                 } else if (img.className?.includes("col-sm-4")) {
                   colW = "md:w-1/3";
+                } else if (img.className?.includes("col-sm-3")) {
+                  colW = "md:w-1/4";
                 }
                 
                 const mt = img.className?.includes("s-t30") ? "mt-[30px]" : "mt-[50px]";

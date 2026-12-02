@@ -30,8 +30,8 @@ const HomeParetoSection = () => {
                 decoding="async"
               />
               <h2 className="text-black text-[24px] font-[500] uppercase leading-[1.3] mt-[3rem]">
-                Not just a clever name. <br className="hidden md:block" />
-                But a strategic operating principle.
+                Not just a clever name— <br className="hidden md:block" />
+                a strategic operating principle.
               </h2>
 
               <div className="mt-[20px]">
@@ -45,11 +45,11 @@ const HomeParetoSection = () => {
           <div className="w-full max-w-[1000px] mx-auto px-[15px]">
             <SharedReveal direction="up" delay={0.4}>
               <p className="mt-[2.5rem] mb-[30px] text-[#222] max-w-[1000px] mx-auto text-[18px] leading-[1.6]">
-                Stop fighting for the 80% that doesn&apos;t matter. Most businesses drown in 
-                &quot;creative clutter&quot;—wasting budgets on vanity metrics and noise. We 
-                specialize in identifying your high-velocity levers: the critical 20% of 
-                strategy and design that generates 80% of your growth. We don&apos;t just 
-                design; we engineer efficiency.
+                Stop fighting for the 80% that doesn&apos;t matter. Most businesses waste
+                budgets on vanity metrics and creative clutter. We isolate your
+                high-velocity levers: the critical 20% of strategy and design that
+                generates 80% of your growth. We don&apos;t just design; we engineer
+                efficiency.
               </p>
               {!isExpanded && (
                 <button 
@@ -74,15 +74,15 @@ const HomeParetoSection = () => {
                     {[
                       {
                         title: "Lead Density",
-                        desc: "Volume is a vanity metric. We ignore the 'clicks' and focus on the 20% of high-intent visitors who actually convert. We optimize for lead density, not just traffic."
+                        desc: "Volume is a vanity metric. We look past raw clicks to focus on the 20% of high-intent visitors who actually convert—optimizing for lead density, not just traffic."
                       },
                       {
                         title: "Strategic SEO",
-                        desc: "Stop chasing a thousand keywords. We dominate the 20% of search terms that own 80% of the market intent. We deliver dominance where it actually moves the needle."
+                        desc: "Stop chasing a thousand keywords. We own the 20% of search terms that capture 80% of market intent—delivering results where it actually moves the needle."
                       },
                       {
                         title: "High-Octane Content",
-                        desc: "Most content is noise. We engineer the 20% of messaging that resonates with your customer's core needs. Pure signal, zero clutter, maximum retention."
+                        desc: "Most content gets ignored. We craft the 20% of messaging that speaks directly to your customer's core needs. Pure signal, zero fluff, maximum retention."
                       }
                     ].map((item, i) => (
                       <div key={i} className="w-full md:w-1/3 px-[15px] mb-[40px] md:mb-0">

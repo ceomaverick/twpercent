@@ -16,8 +16,8 @@ const HomeSubscribeSection = () => {
         <div className="flex flex-wrap items-center -mx-[15px]">
           <div className="w-full md:w-5/12 px-[15px] mb-8 md:mb-0 text-center md:text-left">
             <p className="tracking-[1px]">
-              Sign up for our newsletter to get the latest news, announcements and
-              event information.
+              Sharpest 80/20 marketing insights, case studies, and
+              agency updates—straight to your inbox.
             </p>
           </div>
           

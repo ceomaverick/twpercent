@@ -24,16 +24,16 @@ const AboutFreelancerCTA = () => {
             </SharedReveal>
             <SharedReveal direction="down" delay={0.4}>
               <h1 className="text-[26px] md:text-[45px] font-[100] uppercase mb-[30px] leading-[1.2] tracking-[2px]">
-                Hiring freelancers.
-                <br /> Eighty percent of the time.
+                Core strategy in-house.
+                <br /> Execution at scale.
               </h1>
             </SharedReveal>
             <SharedReveal direction="up" delay={0.6}>
               <p>
-                While our core team focuses on important functions that immediately
-                affect the bottom line of our clients, it is still important to have
-                talented professionals to execute the remaining eighty percent. Which
-                is why, we hire talented freelancers.
+                Our core team handles the high-impact 20% that drives your
+                growth, while our vetted network of specialist freelancers
+                brings the remaining 80% to life.
+
               </p>
             </SharedReveal>
           </div>

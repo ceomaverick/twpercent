@@ -76,8 +76,8 @@ const AboutHero = () => {
               className="text-[25px] md:text-[45px] text-white font-[100] mb-[30px] uppercase leading-[1.2]"
             >
               <span className="eyebrow block mb-[10px]">Advertising Experts in Mumbai</span>
-              Most Effective. <br className="hidden md:block" />
-              Twenty Percent of the time.
+              Small Team. <br className="hidden md:block" />
+              Outsized Impact.
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 50 }}
@@ -86,7 +86,7 @@ const AboutHero = () => {
               transition={{ duration: 0.8, delay: 1 }}
               className="text-white uppercase tracking-[2px] text-[14px] md:text-[18px] font-[300]"
             >
-              That is all that matters, after all.
+              We focus on the vital 20% that drives 80% of your growth.
             </motion.p>
           </div>
         </div>

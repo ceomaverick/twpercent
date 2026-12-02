@@ -129,7 +129,7 @@ const HomeHero = () => {
               className="text-[25px] md:text-[45px] text-white font-[100] mb-[30px] uppercase leading-[1.2] tracking-normal"
             >
               <span className="eyebrow block mb-[10px]">Advertising Agency in Mumbai</span>
-              Minimize efforts. Maximize results. <br className="hidden md:block" /> Do more with
+              Minimize effort. Maximize results. <br className="hidden md:block" /> Do more with
               TwentyPercent <sup className="text-[0.4em] align-top">™</sup>
             </motion.h1>
             

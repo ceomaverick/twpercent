@@ -321,6 +321,53 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             type: "text",
             className: "col-sm-6",
             content: {
+              client: "The Vedas",
+              project: "Web Design, Editorial Architecture & Multilingual UX",
+            },
+          },
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              details:
+                "Eternal Wisdom, Distilled for Modern Minds. For The Vedas digital knowledge repository, we structured thousands of ancient Sanskrit verses across the Rigveda, Samaveda, Yajurveda, and Atharvaveda—alongside their four textual layers (Samhita, Brahmana, Aranyaka, and Upanishad)—into an approachable editorial experience. Set against a warm parchment-and-saffron palette, the interface pairs book-by-book summaries and curiosity-led discovery with bilingual English and Marathi support.",
+            },
+          },
+        ],
+        gallery: [{ src: "/img/folio/web/vedas-unbound.webp", className: "col-sm-12" }],
+      },
+      {
+        introColumns: [
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              client: "Inaaya Gifts, Pune.",
+              project: "Web Design & Digital Strategy",
+            },
+          },
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              details:
+                "Corporate Gifting, Elevated with Purpose. For Inaaya Gifts—a brand built by women, for women—we crafted a refined, editorial web experience centered around a signature teal-and-ivory palette. Designed to move beyond generic corporate giveaways, the platform showcases curated jewelry, skincare, and wellness hampers with effortless inquiry flows, custom branding options, and pan-India bulk delivery clarity.",
+            },
+          },
+        ],
+        gallery: [
+          { src: "/img/folio/web/inaaya-gifts-01.webp", className: "col-sm-3" },
+          { src: "/img/folio/web/inaaya-gifts-02.webp", className: "col-sm-3" },
+          { src: "/img/folio/web/inaaya-gifts-03.webp", className: "col-sm-3" },
+          { src: "/img/folio/web/inaaya-gifts-04.webp", className: "col-sm-3" },
+        ],
+      },
+      {
+        introColumns: [
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
               client: "Isthetique (Medical Concierge, Turkey)",
               project: "Digital Strategy & Web Design",
             },
@@ -669,9 +716,10 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/col/dabur-madhukantha-01.webp", className: "col-sm-12" },
-          { src: "/img/folio/col/dabur-madhukantha-02.webp", className: "col-sm-6" },
-          { src: "/img/folio/col/dabur-madhukantha-03.webp", className: "col-sm-6" },
+          { src: "/img/folio/col/m1.webp", className: "col-sm-12" },
+          { src: "/img/folio/col/m2.webp", className: "col-sm-6" },
+          { src: "/img/folio/col/m3.webp", className: "col-sm-6" },
+          { src: "/img/folio/col/m4.webp", className: "col-sm-12" },
         ],
       },
     ],

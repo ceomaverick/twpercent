@@ -35,9 +35,9 @@ const ServicesGraphicDesign = () => {
                 </svg>
               </div>
               <p className="text-[17px] leading-[1.7] text-[#444] mb-[20px]">
-                Visual noise is the enemy of effectiveness. We strip away the clutter 
-                to deliver a singular, potent brand message that resonates instantly 
-                across every physical and digital touchpoint.
+                Clutter kills attention. We strip away visual noise to deliver
+                one clear brand message that lands instantly across every
+                physical and digital touchpoint.
               </p>
             </SharedReveal>
           </div>
@@ -46,9 +46,9 @@ const ServicesGraphicDesign = () => {
             <SharedReveal direction="down" delay={0.4}>
               <h4 className="text-[18px] font-medium mb-[15px] uppercase text-[#222]">CREATIVE DESIGN</h4>
               <p>
-                We don&apos;t just &apos;make it look good.&apos; We engineer visual systems that 
-                build immediate authority, whether creating a new identity or 
-                evolving an established brand for a high-velocity market.
+                Good design isn&apos;t decoration—it&apos;s authority. Whether launching
+                from scratch or refreshing an established brand, we build visual
+                systems that command trust at first glance.
               </p>
             </SharedReveal>
           </div>
@@ -56,9 +56,9 @@ const ServicesGraphicDesign = () => {
             <SharedReveal direction="down" delay={0.5}>
               <h4 className="text-[18px] font-medium mb-[15px] uppercase text-[#222]">MARKETING COLLATERAL</h4>
               <p>
-                Every piece of collateral is a leverage point. From stationery to 
-                signage, we ensure your printed materials work harder—capturing 
-                attention and reinforcing your market position with precision.
+                Every printed piece should pull its weight. From stationery to
+                signage, we design collateral that captures attention and
+                reinforces your positioning.
               </p>
             </SharedReveal>
           </div>

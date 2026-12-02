@@ -21,15 +21,15 @@ const HomeAgencyIntroduction = () => {
           <div className="w-full md:w-1/2 hidden md:block">
             <SharedReveal direction="up" delay={0.3} className="px-[15px] py-[6rem] md:pl-[6rem] md:pr-0">
               <h2 className="text-black text-[24px] font-[500] uppercase leading-[1.3] mb-[2rem] mt-[3rem]">
-                TWENTYPERCENT<sup className="text-[0.4em] align-top">™</sup> <br className="hidden md:block" /> A highly effective branding and
-                digital marketing agency.
+                TWENTYPERCENT<sup className="text-[0.4em] align-top">™</sup> <br className="hidden md:block" /> Branding and digital marketing
+                built for impact.
               </h2>
               <p className="text-[17px] leading-[1.7] text-[#444]">
-                Most agencies sell creativity. We sell effectiveness. Our proprietary 
-                methodology isolates the core levers of your brand’s performance, 
-                stripping away the noise that standard advertising creates. The 
-                result is a streamlined, high-velocity operation that captures 
-                maximum market share with significantly less waste.
+                Most agencies sell creativity. We sell effectiveness. Our
+                methodology isolates the core levers of your brand’s performance,
+                stripping away the noise of standard advertising. The result is
+                a sharper, faster marketing engine that captures more market
+                share with less waste.
               </p>
             </SharedReveal>
           </div>

@@ -43,11 +43,10 @@ const AboutTeamLeader = () => {
                 Avinash Deshmukh | <span className="text-[#999] font-[300] normal-case text-[0.75em]">Creative Lead & Tech Nerd</span>
               </h2>
               <p className="pb-[20px] text-[17px] leading-[1.7] text-[#444]">
-                Architect of Impact. With over a decade of navigating high-stakes 
-                advertising, Avinash specializes in isolating the strategic narratives 
-                that standard campaigns miss. He doesn&apos;t just &quot;tinker&quot; in design; he 
-                engineers visual ecosystems built for technical precision and immediate 
-                market authority.
+                With over a decade in high-stakes advertising, Avinash
+                specializes in uncovering the strategic narratives that standard
+                campaigns miss. He doesn&apos;t just design—he builds visual
+                systems grounded in technical precision and market authority.
               </p>
 
               <div className="space-y-[10px] mt-[30px]">

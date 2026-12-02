@@ -16,12 +16,11 @@ const HomePitchSection = () => {
         <div className="flex flex-wrap -mx-[15px]">
           <div className="w-full px-[15px]">
             <SharedReveal direction="down" delay={0.2}>
-              <h2 className="text-black text-[24px] font-[500] uppercase tracking-[2px] mb-[15px]">REQUEST A QUOTE</h2>
+              <h2 className="text-black text-[24px] font-[500] uppercase tracking-[2px] mb-[15px]">LET&apos;S TALK BUSINESS</h2>
               <p>
-                Want to reinvigorate your brand, develop a world-class retina-ready
-                website or design a visually stunning brochure, we are the people to
-                have on your speed dial. Let&apos;s grab a cup of coffee and talk
-                business.
+                Ready to sharpen your brand, launch a high-performing website,
+                or craft standout print collateral? Put us on speed dial—let&apos;s
+                grab a coffee and get to work.
               </p>
             </SharedReveal>
           </div>

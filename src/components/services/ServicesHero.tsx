@@ -77,7 +77,7 @@ const ServicesHero = () => {
             >
               <span className="eyebrow block mb-[10px]">Web Design & Branding Services</span>
               digital. graphic design. branding. <br className="hidden md:block" />
-              effective immediately.
+              built for impact.
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 50 }}
@@ -86,7 +86,7 @@ const ServicesHero = () => {
               transition={{ duration: 0.8, delay: 1 }}
               className="text-white uppercase tracking-[2px] text-[14px] md:text-[18px] font-[300]"
             >
-              Serving results. saving money and efforts.
+              Driving results. Saving time, money, and effort.
             </motion.p>
           </div>
         </div>

@@ -65,15 +65,14 @@ const HomeApplicationSection = () => {
           <div className="w-full md:w-5/12 px-[15px] text-left mb-[60px] md:mb-0">
             <SharedReveal direction="up" delay={0.2}>
               <h2 className="text-black text-[24px] font-[500] uppercase pb-[15px] leading-[1.3]">
-                We determine that <br className="hidden md:block" />
-                20% in everything we do.
+                We apply the 20% rule <br className="hidden md:block" />
+                to everything we do.
               </h2>
               <p>
-                We help our clients determine the critically influential factors that
-                contribute to the success of their marketing campaign. Based on
-                marketing data and insights, the TwentyPercent&apos;s methodology figures
-                out a way to maximize results and put a strategy in the place to
-                achieve them with minimal efforts.
+                We help clients pinpoint the critical factors that drive
+                campaign success. Backed by market data and insights,
+                TwentyPercent&apos;s methodology turns those insights into a
+                focused strategy—maximizing results with minimal effort.
               </p>
             </SharedReveal>
           </div>
