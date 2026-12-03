@@ -21,7 +21,7 @@ const SharedFooter = () => {
                 alt="TwentyPercent Logo"
                 width={170}
                 height={68}
-                className="mx-auto md:mx-0 opacity-80"
+                className="mx-auto md:mx-0 opacity-95"
                 style={{ width: '170px', height: 'auto' }}
                 loading="lazy"
                 decoding="async"
@@ -36,8 +36,8 @@ const SharedFooter = () => {
             </div>
 
             {/* Address & Contact Sections */}
-            <div className="w-full md:w-3/12 px-[15px] mb-10 md:mb-0">
-              <div className="mb-8">
+            <div className="w-full md:w-3/12 px-[15px] mb-10 md:mb-0 flex flex-wrap md:block -mx-[15px] md:mx-0">
+              <div className="w-1/2 md:w-full px-[15px] md:px-0 md:mb-8">
                 <h5 className="font-[500] text-[#111] pb-[10px] uppercase text-[14px] tracking-[1px]">ADDRESS</h5>
                 <p className="text-[15px] font-[300] leading-[1.6] text-[#444]">
                   TWENTYPERCENT, <br />
@@ -45,7 +45,7 @@ const SharedFooter = () => {
                   Kamothe, NM 410209
                 </p>
               </div>
-              <div>
+              <div className="w-1/2 md:w-full px-[15px] md:px-0">
                 <h5 className="font-[500] text-[#111] pb-[10px] uppercase text-[14px] tracking-[1px]">CONTACT</h5>
                 <p className="text-[15px] font-[300] leading-[1.6] text-[#444]">
                   (+091) 88790 94014 <br />

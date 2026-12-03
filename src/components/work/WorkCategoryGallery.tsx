@@ -20,14 +20,13 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
       {sections.map((section, index) => (
         <section
           key={index}
-          className={`w-full h-auto py-[80px] pb-[60px] ${index % 2 !== 0 ? "bg-[#f9f9f9]" : "bg-white"}`}
+          className={`w-full h-auto py-[80px] pb-[60px] overflow-x-hidden ${index % 2 !== 0 ? "bg-[#f9f9f9]" : "bg-white"}`}
         >
           <div className="container">
             <div className="flex flex-wrap -mx-[15px]">
               {/* Introduction Columns */}
               {section.introColumns.map((col, i) => {
                 const isFirst = i === 0;
-                const revealDir = isFirst ? "left" : "right";
                 
                 // Map col-sm-6 etc to Tailwind
                 let colW = "md:w-1/2";
@@ -35,8 +34,8 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
                 else if (col.className?.includes("col-sm-4")) colW = "md:w-1/3";
                 
                 return (
-                  <div key={i} className={`relative w-full px-[15px] ${colW}`}>
-                    <SharedReveal direction={revealDir} delay={0.2 + i * 0.1}>
+                  <div key={i} className={`relative w-full px-[15px] ${colW} ${col.type === "image" ? "order-[-2] md:order-none" : "order-[-1] md:order-none"}`}>
+                    <SharedReveal direction="up" delay={i * 0.1} duration={0.45}>
                       {col.type === "image" && col.image && (
                         <Image
                           src={col.image}
@@ -49,7 +48,7 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
                         />
                       )}
                       {col.type === "text" && col.content && (
-                        <div className="text-left">
+                        <div className="text-left mt-8 md:mt-0">
                           {col.content.client && (
                             <>
                               <h5 className="font-[500] text-[15px] pb-[10px] m-0 leading-[14px] uppercase text-[#111]">

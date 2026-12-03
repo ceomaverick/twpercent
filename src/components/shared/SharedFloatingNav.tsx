@@ -35,7 +35,7 @@ const SharedFloatingNav = () => {
   return (
     <div className="sticky top-[56px] md:top-[77px] z-40 w-full bg-white/95 backdrop-blur-md border-b border-neutral-200 py-3">
       <nav className="legacy-container flex items-center justify-between gap-4">
-        <div className="flex items-center gap-1 md:gap-2 overflow-x-auto max-w-full">
+        <div className="flex flex-wrap items-center justify-center md:justify-start gap-1 md:gap-2 w-full md:w-auto">
           {categories.map((cat) => {
             const isActive = pathname === cat.href;
             return (

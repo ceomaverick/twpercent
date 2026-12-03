@@ -11,8 +11,8 @@ import SharedReveal from "@/components/shared/SharedReveal";
 
 const HomeAgencyIntroduction = () => {
   return (
-    <section className="relative min-h-[500px] bg-[#f7f7f7] border-b border-[#eee] overflow-hidden">
-      <div className="absolute top-0 left-0 w-full md:w-1/2 h-[600px] md:h-full bg-[url('/img/bg/office-bg-optimised.jpg')] bg-cover bg-top z-0"></div>
+    <section className="hidden min-[600px]:block relative min-h-[500px] bg-[#f7f7f7] border-b border-[#eee] overflow-hidden">
+      <div className="hidden min-[600px]:block absolute top-0 left-0 w-full md:w-1/2 h-[600px] md:h-full min-[600px]:bg-[url('/img/bg/office-bg-optimised.jpg')] bg-cover bg-top z-0"></div>
       
       <div className="legacy-container relative z-10">
         <div className="flex flex-wrap">

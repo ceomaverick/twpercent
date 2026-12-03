@@ -57,7 +57,7 @@ export default async function CategoryPage({
   const heroBg = heroBackgrounds[data.heroClass] || "";
 
   return (
-    <main>
+    <main className="overflow-x-clip">
       <WorkCategoryHero title={data.title} heroBg={heroBg} />
       <SharedFloatingNav />
       <WorkCategoryGallery sections={data.sections} />

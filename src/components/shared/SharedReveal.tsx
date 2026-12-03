@@ -51,7 +51,7 @@ export const SharedReveal = ({
     <motion.div
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: false, amount: "some" }}
+      viewport={{ once: true, amount: "some" }}
       variants={variants}
       className={className}
     >

@@ -22,14 +22,14 @@ const HomeSubscribeSection = () => {
           </div>
           
           <div className="w-full md:w-6/12 md:ml-[8.333%] px-[15px]">
-            <div className="flex items-center w-full max-w-lg mx-auto md:ml-auto md:mr-0 py-[25px]">
+            <div className="flex items-stretch w-full max-w-lg mx-auto md:ml-auto md:mr-0 py-[25px]">
               <input 
                 type="email" 
-                className="flex-1 rounded-l-[25px] border border-[#eee] bg-white text-black px-[2rem] py-[1rem] text-[14px] font-[300] focus:outline-none placeholder:text-gray-400" 
+                className="flex-1 min-w-0 rounded-l-[25px] border border-[#eee] bg-white text-black px-4 sm:px-[2rem] py-[1rem] text-[14px] font-[300] focus:outline-none placeholder:text-gray-400" 
                 placeholder="EMAIL" 
               />
               <button 
-                className="rounded-r-[25px] border-l-0 border border-[#eee] bg-[#f6f6f6] text-black px-[2rem] py-[1rem] text-[15px] font-[500] tracking-[1px] hover:bg-white transition-all duration-300 uppercase"
+                className="shrink-0 rounded-r-[25px] border-l-0 border border-[#eee] bg-[#f6f6f6] text-black px-4 sm:px-[2rem] py-[1rem] text-[15px] font-[500] tracking-[1px] hover:bg-white transition-all duration-300 uppercase"
                 type="submit"
               >
                 SUBSCRIBE

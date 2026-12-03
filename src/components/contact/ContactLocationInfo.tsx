@@ -17,7 +17,7 @@ const LocationInfo = () => {
         className="absolute inset-0 z-0 bg-cover bg-center grayscale contrast-125"
         style={{ backgroundImage: "url('/img/contact/kamothe-cityscape.webp')" }}
       >
-        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="absolute inset-0 bg-black/75"></div>
       </div>
 
       <div className="legacy-container relative z-10 py-20 w-full">

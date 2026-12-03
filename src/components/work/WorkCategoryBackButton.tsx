@@ -11,7 +11,7 @@ import SharedReveal from "@/components/shared/SharedReveal";
 
 const WorkCategoryBackButton = () => {
   return (
-    <section className="w-full bg-white pb-[60px]">
+    <section className="w-full bg-white pb-[60px] overflow-x-hidden">
       <div className="container">
         <div className="flex flex-wrap -mx-[15px] mt-[50px] text-center">
           <div className="w-full px-[15px]">
