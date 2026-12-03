@@ -117,6 +117,30 @@ export const portfolioData: Record<string, PortfolioCategory> = {
       },
       {
         introColumns: [
+          { type: "image", image: "/img/folio/logo/suruchi/Suruchi-bottle.webp" },
+          {
+            type: "text",
+            content: {
+              client: "Suruchi Dairy",
+              project: "Brand Identity & Packaging System",
+              details:
+                "Tradition Engineered for Scale. From a single village dairy in 1997 to a household name processing 350,000 litres daily across Pune, Mumbai, and Ahmednagar—we crafted a cohesive visual identity spanning milk pouches, ghee, tetra packs, retail kiosks, and fleet branding.",
+            },
+          },
+        ],
+        gallery: [
+          { src: "/img/folio/logo/suruchi/suruchi-milk.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/suruchi/Suruchi-ghee.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/suruchi/Suruchi-tetra.webp", className: "col-sm-12" },
+          { src: "/img/folio/logo/suruchi/Suruchi-identity.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/suruchi/Suruchi-coller.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/suruchi/Suruchi-kiosk.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/suruchi/Suruchi-person.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/suruchi/Suruchi-van.webp", className: "col-sm-12" },
+        ],
+      },
+      {
+        introColumns: [
           { type: "image", image: "/img/folio/logo/bloom.jpg" },
           {
             type: "text",
@@ -702,38 +726,6 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             type: "text",
             className: "col-sm-6",
             content: {
-              client: "Dabur",
-              project: "Madhukantha Packaging Design",
-            },
-          },
-          {
-            type: "text",
-            className: "col-sm-6",
-            content: {
-              details:
-                "Shelf Authority Meets Ayurvedic Heritage. For Dabur Madhukantha, we engineered a packaging system that commands instant retail visibility while honoring traditional botanical trust. By pairing rich golden-honey warmth with crisp typographic hierarchy and vivid botanical illustration, every carton and bottle translates efficacy—Fast & Non-Drowsy Relief—into unmistakable shelf dominance.",
-            },
-          },
-        ],
-        gallery: [
-          { src: "/img/folio/col/m1.webp", className: "col-sm-12" },
-          { src: "/img/folio/col/m2.webp", className: "col-sm-6" },
-          { src: "/img/folio/col/m3.webp", className: "col-sm-6" },
-          { src: "/img/folio/col/m4.webp", className: "col-sm-12" },
-        ],
-      },
-    ],
-  },
-  social: {
-    title: "SOCIAL MEDIA",
-    heroClass: "social-bg",
-    sections: [
-      {
-        introColumns: [
-          {
-            type: "text",
-            className: "col-sm-6",
-            content: {
               client: "TameKnot Data Consultancy",
               project: "Digital Intent Campaign",
             },
@@ -756,6 +748,33 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           { src: "/img/folio/social/tameknot-social-06.jpg", className: "col-sm-6" },
           { src: "/img/folio/social/tameknot-social-07.jpg", className: "col-sm-6" },
           { src: "/img/folio/social/tameknot-social-08.jpg", className: "col-sm-6" },
+        ],
+      },
+      {
+        isOdd: true,
+        introColumns: [
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              client: "Dabur",
+              project: "Madhukantha Packaging Design",
+            },
+          },
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              details:
+                "Shelf Authority Meets Ayurvedic Heritage. For Dabur Madhukantha, we engineered a packaging system that commands instant retail visibility while honoring traditional botanical trust. By pairing rich golden-honey warmth with crisp typographic hierarchy and vivid botanical illustration, every carton and bottle translates efficacy—Fast & Non-Drowsy Relief—into unmistakable shelf dominance.",
+            },
+          },
+        ],
+        gallery: [
+          { src: "/img/folio/col/m1.webp", className: "col-sm-12" },
+          { src: "/img/folio/col/m2.webp", className: "col-sm-6" },
+          { src: "/img/folio/col/m3.webp", className: "col-sm-6" },
+          { src: "/img/folio/col/m4.webp", className: "col-sm-12" },
         ],
       },
     ],

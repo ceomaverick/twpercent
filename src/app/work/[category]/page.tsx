@@ -1,3 +1,4 @@
+import SharedFloatingNav from "@/components/shared/SharedFloatingNav";
 import { portfolioData } from "@/data/portfolio";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
@@ -58,6 +59,7 @@ export default async function CategoryPage({
   return (
     <main>
       <WorkCategoryHero title={data.title} heroBg={heroBg} />
+      <SharedFloatingNav />
       <WorkCategoryGallery sections={data.sections} />
       <WorkCategoryBackButton />
     </main>

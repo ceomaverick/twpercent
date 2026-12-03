@@ -46,13 +46,6 @@ const WorkPortfolioGrid = () => {
       isReversed: false,
     },
     {
-      title: "SOCIAL MEDIA",
-      description: "Social Media Campaigns",
-      imageSrc: "/img/folio/social-campaign.jpg",
-      href: "/work/social",
-      isReversed: true,
-    },
-    {
       title: "CREATIVE EXPLOITS",
       description: "Corporate Profile and Reports",
       imageSrc: "/img/folio/exploit.jpg",

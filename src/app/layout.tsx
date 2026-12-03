@@ -114,7 +114,6 @@ export default function RootLayout({
             {children}
             <SharedFooter />
           </div>
-          <SharedFloatingNav />
         </LoadingProvider>
       </body>
     </html>

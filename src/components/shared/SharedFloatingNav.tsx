@@ -29,14 +29,13 @@ const SharedFloatingNav = () => {
     { name: "Web", href: "/work/websites" },
     { name: "Print", href: "/work/print" },
     { name: "Collateral", href: "/work/collateral" },
-    { name: "Social", href: "/work/social" },
     { name: "Exploits", href: "/work/exploits" },
   ];
 
   return (
-    <div className="fixed bottom-8 left-1/2 -translate-x-1/2 z-[999999999] pointer-events-none flex justify-center w-full md:w-auto px-4">
-      <nav className="pointer-events-auto flex items-center bg-white/60 backdrop-blur-xl backdrop-saturate-150 border border-white/40 px-2 py-2 rounded-full shadow-[0_20px_50px_rgba(0,0,0,0.15)] ring-1 ring-black/5">
-        <div className="flex items-center gap-1 md:gap-2">
+    <div className="sticky top-[56px] md:top-[77px] z-40 w-full bg-white/95 backdrop-blur-md border-b border-neutral-200 py-3">
+      <nav className="legacy-container flex items-center justify-between gap-4">
+        <div className="flex items-center gap-1 md:gap-2 overflow-x-auto max-w-full">
           {categories.map((cat) => {
             const isActive = pathname === cat.href;
             return (
@@ -44,10 +43,10 @@ const SharedFloatingNav = () => {
                 key={cat.href}
                 href={cat.href}
                 className={`
-                  relative px-3 md:px-5 py-1.5 rounded-full text-[9px] md:text-[10px] uppercase transition-all duration-500 ease-out
+                  relative px-3 md:px-4 py-1.5 rounded-full text-[12px] uppercase whitespace-nowrap transition-all duration-300 ease-out
                   ${isActive 
-                    ? "bg-black text-white shadow-md shadow-black/10 scale-105" 
-                    : "text-neutral-600 hover:bg-black/5 hover:text-black hover:scale-105 active:scale-95"
+                    ? "bg-black text-white shadow-sm" 
+                    : "text-neutral-600 hover:bg-black/5 hover:text-black"
                   }
                 `}
               >
@@ -56,6 +55,12 @@ const SharedFloatingNav = () => {
             );
           })}
         </div>
+        <Link
+          href="/contact"
+          className="hidden md:inline-flex items-center text-[12px] uppercase tracking-[1px] text-neutral-600 hover:text-black whitespace-nowrap transition-colors duration-300"
+        >
+          Start a Project →
+        </Link>
       </nav>
     </div>
   );
