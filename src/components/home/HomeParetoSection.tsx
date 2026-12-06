@@ -22,7 +22,7 @@ const HomeParetoSection = () => {
           <div className="w-full">
             <SharedReveal direction="down" delay={0.2} className="flex flex-col items-center">
               <Image
-                src="/img/svg/twenty-nav-logo.svg"
+                src="/icons/twenty-nav-logo.svg"
                 alt="TwentyPercent Logo"
                 width={200}
                 height={50}

@@ -17,7 +17,7 @@ const SharedFooter = () => {
             {/* Logo and Copyright */}
             <div className="col-span-2 md:col-span-1 text-center md:text-left">
               <Image
-                src="/img/svg/twenty-nav-logo.svg"
+                src="/icons/twenty-nav-logo.svg"
                 alt="TwentyPercent Logo"
                 width={170}
                 height={68}

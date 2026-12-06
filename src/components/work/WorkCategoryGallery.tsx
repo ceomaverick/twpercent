@@ -108,7 +108,7 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
                     key={i}
                     className={`relative px-[15px] ${colW} ${mt}`}
                   >
-                    <SharedReveal direction="up" delay={0.4 + i * 0.05}>
+                    <SharedReveal direction="up" delay={0.15 + (i % 4) * 0.05}>
                       <Image
                         src={img.src}
                         alt="Portfolio Gallery Image"

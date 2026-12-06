@@ -15,7 +15,7 @@ const LocationInfo = () => {
       {/* Background Image with Monochromatic Overlay */}
       <div 
         className="absolute inset-0 z-0 bg-cover bg-center grayscale contrast-125"
-        style={{ backgroundImage: "url('/img/contact/kamothe-cityscape.webp')" }}
+        style={{ backgroundImage: "url('/images/contact/kamothe-cityscape.webp')" }}
       >
         <div className="absolute inset-0 bg-black/75"></div>
       </div>

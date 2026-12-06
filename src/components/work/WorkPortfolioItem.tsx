@@ -46,7 +46,7 @@ const WorkPortfolioItem = ({
           >
             <div className="relative w-20 h-20 md:w-24 md:h-24">
               <Image
-                src="/img/svg/circle.svg"
+                src="/icons/circle.svg"
                 alt="View Project"
                 fill
                 sizes="(max-width: 768px) 80px, 96px"

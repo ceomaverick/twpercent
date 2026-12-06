@@ -97,7 +97,7 @@ const HomeHero = () => {
     >
       <div className="absolute inset-0 z-0">
         <Image
-          src="/img/bg/home-bg-dark-optimised.jpg"
+          src="/images/backgrounds/home-bg-dark-optimised.jpg"
           alt="Effective Advertising Agency in Mumbai"
           fill
           priority

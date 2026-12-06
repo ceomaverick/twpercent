@@ -36,7 +36,7 @@ const SharedNavbar = () => {
         <div className="flex items-center">
           <Link href="/" className="inline-block">
             <Image 
-              src="/img/svg/twenty-nav-logo.svg" 
+              src="/icons/twenty-nav-logo.svg" 
               alt="TwentyPercent Designs" 
               width={150}
               height={60}

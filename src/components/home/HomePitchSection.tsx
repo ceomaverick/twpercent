@@ -40,7 +40,7 @@ const HomePitchSection = () => {
         </div>
         
         {/* Adjusted to -300px as per user request */}
-        <div className="w-full h-[570px] bg-[url('/img/bg/iphone-color.png')] bg-no-repeat bg-center bg-contain mt-[75px] mb-[-300px] relative z-10"></div>
+        <div className="w-full h-[570px] bg-[url('/images/backgrounds/iphone-color.png')] bg-no-repeat bg-center bg-contain mt-[75px] mb-[-300px] relative z-10"></div>
       </SharedReveal>
     </section>
   );

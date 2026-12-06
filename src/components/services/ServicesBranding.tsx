@@ -32,7 +32,7 @@ const ServicesBranding = () => {
           <div className="w-full md:w-8/12 px-[15px] text-center">
             <SharedReveal direction="up" delay={0.3}>
               <Image
-                src="/img/serv/vb.png"
+                src="/images/services/vb.png"
                 alt="Branding Analysis Hero"
                 width={750}
                 height={500}

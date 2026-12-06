@@ -40,7 +40,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
     sections: [
       {
         introColumns: [
-          { type: "image", image: "/img/folio/logo/philogo.jpg" },
+          { type: "image", image: "/images/work/identity/philogo.jpg" },
           {
             type: "text",
             content: {
@@ -52,12 +52,12 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/logo/phista.jpg", className: "col-sm-12" },
-          { src: "/img/folio/logo/philfolder.jpg", className: "col-sm-6" },
-          { src: "/img/folio/logo/philopen.jpg", className: "col-sm-6" },
-          { src: "/img/folio/logo/phicard.jpg", className: "col-sm-12" },
-          { src: "/img/folio/logo/phishirt.jpg", className: "col-sm-6" },
-          { src: "/img/folio/logo/phicost.jpg", className: "col-sm-6" },
+          { src: "/images/work/identity/phista.jpg", className: "col-sm-12" },
+          { src: "/images/work/identity/philfolder.jpg", className: "col-sm-6" },
+          { src: "/images/work/identity/philopen.jpg", className: "col-sm-6" },
+          { src: "/images/work/identity/phicard.jpg", className: "col-sm-12" },
+          { src: "/images/work/identity/phishirt.jpg", className: "col-sm-6" },
+          { src: "/images/work/identity/phicost.jpg", className: "col-sm-6" },
         ],
       },
       {
@@ -72,18 +72,18 @@ export const portfolioData: Record<string, PortfolioCategory> = {
                 "We captured the high-velocity energy of motion. The identity uses a strategic 'Swoosh-V' geometry to communicate freedom and reliability—the essential levers for building immediate trust in the travel sector.",
             },
           },
-          { type: "image", image: "/img/folio/logo/vibrant-master.jpg" },
+          { type: "image", image: "/images/work/identity/vibrant-master.jpg" },
         ],
         gallery: [
-          { src: "/img/folio/logo/vibrant-stationery.jpg", className: "col-sm-12" },
-          { src: "/img/folio/logo/vibrant-bag.jpg", className: "col-sm-6" },
-          { src: "/img/folio/logo/vibrant-door.jpg", className: "col-sm-6" },
-          { src: "/img/folio/logo/vibrant-mockup.jpg", className: "col-sm-12" },
+          { src: "/images/work/identity/vibrant-stationery.jpg", className: "col-sm-12" },
+          { src: "/images/work/identity/vibrant-bag.jpg", className: "col-sm-6" },
+          { src: "/images/work/identity/vibrant-door.jpg", className: "col-sm-6" },
+          { src: "/images/work/identity/vibrant-mockup.jpg", className: "col-sm-12" },
         ],
       },
       {
         introColumns: [
-          { type: "image", image: "/img/folio/logo/fn-one.jpg" },
+          { type: "image", image: "/images/work/identity/fn-one.jpg" },
           {
             type: "text",
             content: {
@@ -94,7 +94,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/img/folio/logo/fn-two.jpg", className: "col-sm-12" }],
+        gallery: [{ src: "/images/work/identity/fn-two.jpg", className: "col-sm-12" }],
       },
       {
         isOdd: true,
@@ -108,17 +108,17 @@ export const portfolioData: Record<string, PortfolioCategory> = {
                 "Architecting Market Dominance. We transformed 'IQ' from a name into a regional powerhouse, engineering a comprehensive visual system that dominated physical, digital, and outdoor landscapes.",
             },
           },
-          { type: "image", image: "/img/folio/logo/iq-wall.jpg" },
+          { type: "image", image: "/images/work/identity/iq-wall.jpg" },
         ],
         gallery: [
-          { src: "/img/folio/logo/iq-web.jpg", className: "col-sm-12" },
-          { src: "/img/folio/logo/iq-phone.jpg", className: "col-sm-6" },
-          { src: "/img/folio/logo/iq-usb.jpg", className: "col-sm-6" },
+          { src: "/images/work/identity/iq-web.jpg", className: "col-sm-12" },
+          { src: "/images/work/identity/iq-phone.jpg", className: "col-sm-6" },
+          { src: "/images/work/identity/iq-usb.jpg", className: "col-sm-6" },
         ],
       },
       {
         introColumns: [
-          { type: "image", image: "/img/folio/logo/suruchi/Suruchi-bottle.webp" },
+          { type: "image", image: "/images/work/identity/suruchi/Suruchi-bottle.webp" },
           {
             type: "text",
             content: {
@@ -130,21 +130,21 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/logo/suruchi/suruchi-milk.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/suruchi/Suruchi-ghee.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/suruchi/Suruchi-tetra.webp", className: "col-sm-12" },
-          { src: "/img/folio/logo/suruchi/Suruchi-identity.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/suruchi/Suruchi-coller.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/suruchi/Suruchi-kiosk.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/suruchi/Suruchi-person.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/suruchi/Suruchi-van.webp", className: "col-sm-12" },
+          { src: "/images/work/identity/suruchi/suruchi-milk.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/suruchi/Suruchi-ghee.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/suruchi/Suruchi-tetra.webp", className: "col-sm-12" },
+          { src: "/images/work/identity/suruchi/Suruchi-identity.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/suruchi/Suruchi-coller.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/suruchi/Suruchi-kiosk.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/suruchi/Suruchi-person.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/suruchi/Suruchi-van.webp", className: "col-sm-12" },
         ],
       },
       {
         introColumns: [
           {
             type: "image",
-            image: "/img/folio/logo/kausthubha/01-kaushubha-logo-on-th-wall.webp",
+            image: "/images/work/identity/kausthubha/01-kaushubha-logo-on-th-wall.webp",
           },
           {
             type: "text",
@@ -157,25 +157,25 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/logo/kausthubha/14-kaushubha-earth-moving.webp", className: "col-sm-12" },
-          { src: "/img/folio/logo/kausthubha/02-kaushubha-business-card.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/kausthubha/03-kaushubha-office-stationary.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/kausthubha/04-kaushubha-identity-cards.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/kausthubha/05-kaushubha-coffee-mugs.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/kausthubha/06-kaushubha-circket-trophy.webp", className: "col-sm-12" },
-          { src: "/img/folio/logo/kausthubha/07-kaushubha-miner-clothes.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/kausthubha/08-kaushubha-corporate-dress.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/kausthubha/09-kaushubha-ceo.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/kausthubha/10-kaushubha-reception.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/kausthubha/11-kaushubha-metro-station.webp", className: "col-sm-12" },
-          { src: "/img/folio/logo/kausthubha/12-kaushubha-monument.webp", className: "col-sm-6" },
-          { src: "/img/folio/logo/kausthubha/13-kaushubha-site-office.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/kausthubha/14-kaushubha-earth-moving.webp", className: "col-sm-12" },
+          { src: "/images/work/identity/kausthubha/02-kaushubha-business-card.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/kausthubha/03-kaushubha-office-stationary.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/kausthubha/04-kaushubha-identity-cards.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/kausthubha/05-kaushubha-coffee-mugs.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/kausthubha/06-kaushubha-circket-trophy.webp", className: "col-sm-12" },
+          { src: "/images/work/identity/kausthubha/07-kaushubha-miner-clothes.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/kausthubha/08-kaushubha-corporate-dress.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/kausthubha/09-kaushubha-ceo.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/kausthubha/10-kaushubha-reception.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/kausthubha/11-kaushubha-metro-station.webp", className: "col-sm-12" },
+          { src: "/images/work/identity/kausthubha/12-kaushubha-monument.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/kausthubha/13-kaushubha-site-office.webp", className: "col-sm-6" },
         ],
       },
       {
         isOdd: true,
         introColumns: [
-          { type: "image", image: "/img/folio/logo/bloom.jpg" },
+          { type: "image", image: "/images/work/identity/bloom.jpg" },
           {
             type: "text",
             content: {
@@ -187,7 +187,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/logo/bloom-large.jpg", className: "col-sm-12" },
+          { src: "/images/work/identity/bloom-large.jpg", className: "col-sm-12" },
         ],
       },
       {
@@ -203,9 +203,9 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/logo/rashid.jpg", className: "col-sm-6" },
-          { src: "/img/folio/logo/gold.jpg", className: "col-sm-6" },
-          { src: "/img/folio/logo/scale.jpg", className: "col-sm-6" },
+          { src: "/images/work/identity/rashid.jpg", className: "col-sm-6" },
+          { src: "/images/work/identity/gold.jpg", className: "col-sm-6" },
+          { src: "/images/work/identity/scale.jpg", className: "col-sm-6" },
         ],
       },
     ],
@@ -234,10 +234,10 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/brochure/gz1.jpg", className: "col-sm-12" },
-          { src: "/img/folio/brochure/gz2.jpg", className: "col-sm-12" },
-          { src: "/img/folio/brochure/gz3.jpg", className: "col-sm-6" },
-          { src: "/img/folio/brochure/gz4.jpg", className: "col-sm-6" },
+          { src: "/images/work/brochures/gz1.jpg", className: "col-sm-12" },
+          { src: "/images/work/brochures/gz2.jpg", className: "col-sm-12" },
+          { src: "/images/work/brochures/gz3.jpg", className: "col-sm-6" },
+          { src: "/images/work/brochures/gz4.jpg", className: "col-sm-6" },
         ],
       },
       {
@@ -261,10 +261,10 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/graphix/portfolio/brochures/agripro-brochure-01.jpg", className: "col-md-12" },
-          { src: "/graphix/portfolio/brochures/agripro-brochure-02.jpg", className: "col-md-12" },
-          { src: "/graphix/portfolio/brochures/agripro-brochure-03.jpg", className: "col-md-12" },
-          { src: "/graphix/portfolio/brochures/agripro-brochure-04.jpg", className: "col-md-12" },
+          { src: "/images/work/brochures/agripro-brochure-01.jpg", className: "col-md-12" },
+          { src: "/images/work/brochures/agripro-brochure-02.jpg", className: "col-md-12" },
+          { src: "/images/work/brochures/agripro-brochure-03.jpg", className: "col-md-12" },
+          { src: "/images/work/brochures/agripro-brochure-04.jpg", className: "col-md-12" },
         ],
       },
       {
@@ -287,11 +287,11 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/brochure/godrej-brochure-01.jpg", className: "col-sm-12" },
-          { src: "/img/folio/brochure/godrej-brochure-03.jpg", className: "col-sm-6" },
-          { src: "/img/folio/brochure/godrej-brochure-04.jpg", className: "col-sm-6" },
-          { src: "/img/folio/brochure/godrej-brochure-05.jpg", className: "col-sm-6" },
-          { src: "/img/folio/brochure/godrej-brochure-06.jpg", className: "col-sm-6" },
+          { src: "/images/work/brochures/godrej-brochure-01.jpg", className: "col-sm-12" },
+          { src: "/images/work/brochures/godrej-brochure-03.jpg", className: "col-sm-6" },
+          { src: "/images/work/brochures/godrej-brochure-04.jpg", className: "col-sm-6" },
+          { src: "/images/work/brochures/godrej-brochure-05.jpg", className: "col-sm-6" },
+          { src: "/images/work/brochures/godrej-brochure-06.jpg", className: "col-sm-6" },
         ],
       },
       {
@@ -315,8 +315,8 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/brochure/kemps-shoppe-01.jpg", className: "col-sm-6" },
-          { src: "/img/folio/brochure/kemps-shoppe-02.jpg", className: "col-sm-6" },
+          { src: "/images/work/brochures/kemps-shoppe-01.jpg", className: "col-sm-6" },
+          { src: "/images/work/brochures/kemps-shoppe-02.jpg", className: "col-sm-6" },
         ],
       },
       {
@@ -339,9 +339,9 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/brochure/m1.jpg", className: "col-sm-12" },
-          { src: "/img/folio/brochure/m2.jpg", className: "col-sm-6" },
-          { src: "/img/folio/brochure/m3.jpg", className: "col-sm-6" },
+          { src: "/images/work/brochures/m1.jpg", className: "col-sm-12" },
+          { src: "/images/work/brochures/m2.jpg", className: "col-sm-6" },
+          { src: "/images/work/brochures/m3.jpg", className: "col-sm-6" },
         ],
       },
       {
@@ -365,10 +365,10 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/brochure/olm-3.jpg", className: "col-sm-12" },
-          { src: "/img/folio/brochure/olm-4.jpg", className: "col-sm-12" },
-          { src: "/img/folio/brochure/olm-5.jpg", className: "col-sm-12" },
-          { src: "/img/folio/brochure/olm-6.jpg", className: "col-sm-12" },
+          { src: "/images/work/brochures/olm-3.jpg", className: "col-sm-12" },
+          { src: "/images/work/brochures/olm-4.jpg", className: "col-sm-12" },
+          { src: "/images/work/brochures/olm-5.jpg", className: "col-sm-12" },
+          { src: "/images/work/brochures/olm-6.jpg", className: "col-sm-12" },
         ],
       },
     ],
@@ -396,7 +396,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/img/folio/web/vedas-unbound.webp", className: "col-sm-12" }],
+        gallery: [{ src: "/images/work/web/vedas-unbound.webp", className: "col-sm-12" }],
       },
       {
         introColumns: [
@@ -418,10 +418,10 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/web/inaaya-gifts-01.webp", className: "col-sm-3" },
-          { src: "/img/folio/web/inaaya-gifts-02.webp", className: "col-sm-3" },
-          { src: "/img/folio/web/inaaya-gifts-03.webp", className: "col-sm-3" },
-          { src: "/img/folio/web/inaaya-gifts-04.webp", className: "col-sm-3" },
+          { src: "/images/work/web/inaaya-gifts-01.webp", className: "col-sm-3" },
+          { src: "/images/work/web/inaaya-gifts-02.webp", className: "col-sm-3" },
+          { src: "/images/work/web/inaaya-gifts-03.webp", className: "col-sm-3" },
+          { src: "/images/work/web/inaaya-gifts-04.webp", className: "col-sm-3" },
         ],
       },
       {
@@ -443,7 +443,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/img/folio/web/isthetique.webp", className: "col-md-12" }],
+        gallery: [{ src: "/images/work/web/isthetique.webp", className: "col-md-12" }],
       },
       {
         introColumns: [
@@ -465,9 +465,9 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/web/fahrenheit-clinic-01.jpg", className: "col-sm-12" },
-          { src: "/img/folio/web/fahrenheit-clinic-02.jpg", className: "col-sm-6" },
-          { src: "/img/folio/web/fahrenheit-clinic-03.jpg", className: "col-sm-6" },
+          { src: "/images/work/web/fahrenheit-clinic-01.jpg", className: "col-sm-12" },
+          { src: "/images/work/web/fahrenheit-clinic-02.jpg", className: "col-sm-6" },
+          { src: "/images/work/web/fahrenheit-clinic-03.jpg", className: "col-sm-6" },
         ],
       },
       {
@@ -488,7 +488,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/img/folio/web/pacific-habitats-01.jpg", className: "col-sm-12" }],
+        gallery: [{ src: "/images/work/web/pacific-habitats-01.jpg", className: "col-sm-12" }],
       },
       {
         introColumns: [
@@ -508,7 +508,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/img/folio/web/iq-web.jpg", className: "col-sm-12" }],
+        gallery: [{ src: "/images/work/web/iq-web.jpg", className: "col-sm-12" }],
       },
       {
         isOdd: true,
@@ -530,7 +530,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/img/folio/web/raghu_web.jpg", className: "col-sm-12" }],
+        gallery: [{ src: "/images/work/web/raghu_web.jpg", className: "col-sm-12" }],
       },
       {
         introColumns: [
@@ -550,7 +550,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/img/folio/web/agri-web.jpg", className: "col-sm-12" }],
+        gallery: [{ src: "/images/work/web/agri-web.jpg", className: "col-sm-12" }],
       },
       {
         isOdd: true,
@@ -572,7 +572,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/img/folio/web/radix-web.jpg", className: "col-sm-12" }],
+        gallery: [{ src: "/images/work/web/radix-web.jpg", className: "col-sm-12" }],
       },
       {
         introColumns: [
@@ -592,7 +592,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/img/folio/web/nav-web.jpg", className: "col-sm-12" }],
+        gallery: [{ src: "/images/work/web/nav-web.jpg", className: "col-sm-12" }],
       },
     ],
   },
@@ -619,7 +619,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/img/folio/print/monarch.jpg", className: "col-sm-12" }],
+        gallery: [{ src: "/images/work/print/monarch.jpg", className: "col-sm-12" }],
       },
       {
         isOdd: true,
@@ -642,10 +642,10 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/print/iq-p1.jpg", className: "col-sm-6" },
-          { src: "/img/folio/print/iq-p2.jpg", className: "col-sm-6" },
-          { src: "/img/folio/print/iq-p3.jpg", className: "col-sm-6" },
-          { src: "/img/folio/print/iq-p4.jpg", className: "col-sm-6" },
+          { src: "/images/work/print/iq-p1.jpg", className: "col-sm-6" },
+          { src: "/images/work/print/iq-p2.jpg", className: "col-sm-6" },
+          { src: "/images/work/print/iq-p3.jpg", className: "col-sm-6" },
+          { src: "/images/work/print/iq-p4.jpg", className: "col-sm-6" },
         ],
       },
       {
@@ -668,9 +668,9 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/print/nirmal-bang-print-02.jpg", className: "col-sm-4" },
-          { src: "/img/folio/print/nirmal-bang-print-01.jpg", className: "col-sm-4" },
-          { src: "/img/folio/print/nirmal-bang-print-03.jpg", className: "col-sm-4" },
+          { src: "/images/work/print/nirmal-bang-print-02.jpg", className: "col-sm-4" },
+          { src: "/images/work/print/nirmal-bang-print-01.jpg", className: "col-sm-4" },
+          { src: "/images/work/print/nirmal-bang-print-03.jpg", className: "col-sm-4" },
         ],
       },
       {
@@ -694,9 +694,9 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/print/godrej-print-ad-01.jpg", className: "col-sm-4" },
-          { src: "/img/folio/print/godrej-print-ad-02.jpg", className: "col-sm-4" },
-          { src: "/img/folio/print/godrej-print-ad-03.jpg", className: "col-sm-4" },
+          { src: "/images/work/print/godrej-print-ad-01.jpg", className: "col-sm-4" },
+          { src: "/images/work/print/godrej-print-ad-02.jpg", className: "col-sm-4" },
+          { src: "/images/work/print/godrej-print-ad-03.jpg", className: "col-sm-4" },
         ],
       },
       {
@@ -719,8 +719,8 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/print/doon2.jpg", className: "col-sm-6" },
-          { src: "/img/folio/print/doon1.jpg", className: "col-sm-6" },
+          { src: "/images/work/print/doon2.jpg", className: "col-sm-6" },
+          { src: "/images/work/print/doon1.jpg", className: "col-sm-6" },
         ],
       },
     ],
@@ -749,12 +749,12 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/col/iq-golf.jpg", className: "col-sm-12" },
-          { src: "/img/folio/col/iq-inv.jpg", className: "col-sm-6" },
-          { src: "/img/folio/col/iq-gilf-inv.jpg", className: "col-sm-6" },
-          { src: "/img/folio/col/iq-christ.jpg", className: "col-sm-12" },
-          { src: "/img/folio/col/iq-dus.jpg", className: "col-sm-6" },
-          { src: "/img/folio/col/iq-diwali.jpg", className: "col-sm-6" },
+          { src: "/images/work/collateral/iq-golf.jpg", className: "col-sm-12" },
+          { src: "/images/work/collateral/iq-inv.jpg", className: "col-sm-6" },
+          { src: "/images/work/collateral/iq-gilf-inv.jpg", className: "col-sm-6" },
+          { src: "/images/work/collateral/iq-christ.jpg", className: "col-sm-12" },
+          { src: "/images/work/collateral/iq-dus.jpg", className: "col-sm-6" },
+          { src: "/images/work/collateral/iq-diwali.jpg", className: "col-sm-6" },
         ],
       },
       {
@@ -778,14 +778,14 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/social/tameknot-social-01.jpg", className: "col-sm-6" },
-          { src: "/img/folio/social/tameknot-social-02.jpg", className: "col-sm-6" },
-          { src: "/img/folio/social/tameknot-social-03.jpg", className: "col-sm-6" },
-          { src: "/img/folio/social/tameknot-social-04.jpg", className: "col-sm-6" },
-          { src: "/img/folio/social/tameknot-social-05.jpg", className: "col-sm-6" },
-          { src: "/img/folio/social/tameknot-social-06.jpg", className: "col-sm-6" },
-          { src: "/img/folio/social/tameknot-social-07.jpg", className: "col-sm-6" },
-          { src: "/img/folio/social/tameknot-social-08.jpg", className: "col-sm-6" },
+          { src: "/images/work/social/tameknot-social-01.jpg", className: "col-sm-6" },
+          { src: "/images/work/social/tameknot-social-02.jpg", className: "col-sm-6" },
+          { src: "/images/work/social/tameknot-social-03.jpg", className: "col-sm-6" },
+          { src: "/images/work/social/tameknot-social-04.jpg", className: "col-sm-6" },
+          { src: "/images/work/social/tameknot-social-05.jpg", className: "col-sm-6" },
+          { src: "/images/work/social/tameknot-social-06.jpg", className: "col-sm-6" },
+          { src: "/images/work/social/tameknot-social-07.jpg", className: "col-sm-6" },
+          { src: "/images/work/social/tameknot-social-08.jpg", className: "col-sm-6" },
         ],
       },
       {
@@ -809,10 +809,10 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/col/m1.webp", className: "col-sm-12" },
-          { src: "/img/folio/col/m2.webp", className: "col-sm-6" },
-          { src: "/img/folio/col/m3.webp", className: "col-sm-6" },
-          { src: "/img/folio/col/m4.webp", className: "col-sm-12" },
+          { src: "/images/work/collateral/m1.webp", className: "col-sm-12" },
+          { src: "/images/work/collateral/m2.webp", className: "col-sm-6" },
+          { src: "/images/work/collateral/m3.webp", className: "col-sm-6" },
+          { src: "/images/work/collateral/m4.webp", className: "col-sm-12" },
         ],
       },
     ],
@@ -841,9 +841,9 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/exploits/lexus-01.webp", className: "col-sm-4" },
-          { src: "/img/folio/exploits/lexus-02.webp", className: "col-sm-4" },
-          { src: "/img/folio/exploits/lexus-03.webp", className: "col-sm-4" },
+          { src: "/images/work/exploits/lexus-01.webp", className: "col-sm-4" },
+          { src: "/images/work/exploits/lexus-02.webp", className: "col-sm-4" },
+          { src: "/images/work/exploits/lexus-03.webp", className: "col-sm-4" },
         ],
       },
       {
@@ -867,9 +867,9 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/exploits/aria.webp", className: "col-sm-12" },
-          { src: "/img/folio/exploits/aria-1.webp", className: "col-sm-6" },
-          { src: "/img/folio/exploits/aria-2.webp", className: "col-sm-6" },
+          { src: "/images/work/exploits/aria.webp", className: "col-sm-12" },
+          { src: "/images/work/exploits/aria-1.webp", className: "col-sm-6" },
+          { src: "/images/work/exploits/aria-2.webp", className: "col-sm-6" },
         ],
       },
       {
@@ -892,8 +892,8 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/img/folio/exploits/parker-bulwer-lytton.webp", className: "col-sm-6" },
-          { src: "/img/folio/exploits/parker-blank-paper.webp", className: "col-sm-6" },
+          { src: "/images/work/exploits/parker-bulwer-lytton.webp", className: "col-sm-6" },
+          { src: "/images/work/exploits/parker-blank-paper.webp", className: "col-sm-6" },
         ],
       },
     ],

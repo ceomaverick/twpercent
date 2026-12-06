@@ -42,7 +42,7 @@ const ContactForm = () => {
             <SharedReveal direction="down" delay={0.4} className="w-full">
               <div className="relative w-full mx-auto">
                 <Image 
-                  src="/img/contact/phone.webp" 
+                  src="/images/contact/phone.webp" 
                   alt="Contact Us" 
                   width={800}
                   height={534}

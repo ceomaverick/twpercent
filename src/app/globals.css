@@ -84,13 +84,13 @@
   }
 
   .member-one {
-    background-image: url('/img/team/second.jpg');
+    background-image: url('/images/team/second.jpg');
   }
   .member-two {
-    background-image: url('/img/team/third.jpg');
+    background-image: url('/images/team/third.jpg');
   }
   .member-four {
-    background-image: url('/img/team/fourth.jpg');
+    background-image: url('/images/team/fourth.jpg');
   }
 }
 

@@ -26,7 +26,7 @@ const AboutTeamLeader = () => {
           <div className="w-full md:w-5/12 px-[15px] mb-[60px] md:mb-0">
             <div className="relative min-h-[420px] md:mr-[25px] shadow-sm bg-[#f7f7f7]">
               <Image
-                src="/img/team/avi.jpg"
+                src="/images/team/avi.jpg"
                 alt="Avinash Deshmukh"
                 fill
                 sizes="(max-width: 768px) 100vw, 400px"

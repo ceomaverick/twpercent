@@ -48,7 +48,7 @@ const ContactHero = () => {
     >
       <div className="absolute inset-0 z-0">
         <Image
-          src="/img/bg/contact-bg.jpg"
+          src="/images/backgrounds/contact-bg.jpg"
           alt="Contact - TwentyPercent Designs"
           fill
           priority

@@ -7,14 +7,14 @@ import WorkCategoryGallery from "@/components/work/WorkCategoryGallery";
 import WorkCategoryBackButton from "@/components/work/WorkCategoryBackButton";
 
 const heroBackgrounds: Record<string, string> = {
-  "brochure-bg": "/img/bg/spread.jpg",
-  "collateral-bg": "/img/bg/rice.jpg",
-  "exploits-bg": "/img/bg/exp-bg.jpg",
-  "logo-bg": "/img/bg/rice.jpg",
-  "print-bg": "/img/bg/reading.jpg",
-  "web-bg": "/img/bg/laptop.jpg",
-  "exploit-bg": "/img/bg/exp-bg.jpg",
-  "social-bg": "/img/bg/contact-bg-optimised.jpg",
+  "brochure-bg": "/images/backgrounds/spread.jpg",
+  "collateral-bg": "/images/backgrounds/rice.jpg",
+  "exploits-bg": "/images/backgrounds/exp-bg.jpg",
+  "logo-bg": "/images/backgrounds/rice.jpg",
+  "print-bg": "/images/backgrounds/reading.jpg",
+  "web-bg": "/images/backgrounds/laptop.jpg",
+  "exploit-bg": "/images/backgrounds/exp-bg.jpg",
+  "social-bg": "/images/backgrounds/contact-bg-optimised.jpg",
 };
 
 export async function generateStaticParams() {

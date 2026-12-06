@@ -62,7 +62,7 @@ export default function RootLayout({
     "@type": "AdvertisingAgency",
     "name": "TwentyPercent Designs",
     "description": "An 80/20 (Pareto Principle) advertising, branding, and web design agency in Navi Mumbai focused on the vital 20% of strategy and design that drives 80% of business growth.",
-    "image": "https://twentypercent.in/img/svg/twenty-nav-logo.svg",
+    "image": "https://twentypercent.in/icons/twenty-nav-logo.svg",
     "url": "https://twentypercent.in",
     "telephone": "+918879094014",
     "areaServed": ["Mumbai", "Navi Mumbai", "Pune", "India"],

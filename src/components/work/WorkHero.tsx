@@ -48,7 +48,7 @@ const WorkHero = () => {
     >
       <div className="absolute inset-0 z-0">
         <Image
-          src="/img/bg/work-bg.jpg"
+          src="/images/backgrounds/work-bg.jpg"
           alt="Portfolio - TwentyPercent Designs"
           fill
           priority

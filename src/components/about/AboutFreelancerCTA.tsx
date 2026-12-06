@@ -11,7 +11,7 @@ import SharedReveal from "@/components/shared/SharedReveal";
 
 const AboutFreelancerCTA = () => {
   return (
-    <section className="relative bg-[#333] bg-[url('/img/bg/freelancer.jpg')] bg-cover bg-center text-white py-[100px] text-center overflow-hidden">
+    <section className="relative bg-[#333] bg-[url('/images/backgrounds/freelancer.jpg')] bg-cover bg-center text-white py-[100px] text-center overflow-hidden">
       <div className="absolute inset-0 bg-black/50 z-0"></div>
       
       <div className="container relative z-10">

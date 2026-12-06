@@ -7,7 +7,7 @@
  */
 "use client";
 
-import { motion, Variants } from "framer-motion";
+import { motion, useReducedMotion, Variants } from "framer-motion";
 import { ReactNode } from "react";
 
 interface RevealProps {
@@ -22,28 +22,31 @@ export const SharedReveal = ({
   children,
   direction = "up",
   delay = 0,
-  duration = 0.6,
+  duration = 0.4,
   className = "",
 }: RevealProps) => {
+  const shouldReduceMotion = useReducedMotion();
+  const distance = shouldReduceMotion ? 0 : 20;
+
   const variants: Variants = {
     hidden: {
       opacity: 0,
-      y: direction === "up" ? 40 : direction === "down" ? -40 : 0,
-      x: direction === "left" ? 40 : direction === "right" ? -40 : 0,
+      y: direction === "up" ? distance : direction === "down" ? -distance : 0,
+      x: direction === "left" ? distance : direction === "right" ? -distance : 0,
       transition: {
-        duration: 0.3,
-        ease: "easeIn"
-      }
+        duration: 0.25,
+        ease: "easeIn",
+      },
     },
     visible: {
       opacity: 1,
       y: 0,
       x: 0,
       transition: {
-        duration,
-        delay,
-        ease: "easeOut"
-      }
+        duration: shouldReduceMotion ? 0 : duration,
+        delay: shouldReduceMotion ? 0 : delay,
+        ease: [0.22, 1, 0.36, 1],
+      },
     },
   };
 
