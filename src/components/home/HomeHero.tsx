@@ -90,8 +90,8 @@ const HomeHero = () => {
 
   return (
     <motion.section 
-      initial={{ opacity: 0 }}
-      animate={{ opacity: imageLoaded ? 1 : 0 }}
+      initial={{ opacity: 0, y: -30 }}
+      animate={{ opacity: imageLoaded ? 1 : 0, y: imageLoaded ? 0 : -30 }}
       transition={{ duration: 1.2, ease: "easeOut" }}
       className="relative text-center w-full overflow-hidden pt-[56px] md:pt-[77px]"
     >
@@ -109,7 +109,7 @@ const HomeHero = () => {
         />
       </div>
 
-      <div className="legacy-container relative z-10 min-h-[350px] md:min-h-[480px] flex items-center justify-center">
+      <div className="container relative z-10 min-h-[350px] md:min-h-[480px] flex items-center justify-center">
         <div className={`absolute inset-0 z-[-1] transition-opacity duration-1000 ${imageLoaded ? 'opacity-100' : 'opacity-0'}`}>
           <ParticlesProvider init={particlesInit}>
             <Particles
@@ -139,7 +139,7 @@ const HomeHero = () => {
               transition={{ duration: 1, delay: 1.2 }}
             >
               <Link
-                href="/about"
+                href="#pareto"
                 className="inline-block px-[16px] py-[9px] border border-white text-white rounded-full text-[15px] font-normal tracking-wide hover:bg-white hover:text-black transition-all duration-300 uppercase"
               >
                 LEARN MORE

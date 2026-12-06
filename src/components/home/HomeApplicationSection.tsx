@@ -59,7 +59,7 @@ const HomeApplicationSection = () => {
 
   return (
     <section className="bg-[#f7f7f7] border-y border-[#eee] py-[100px] overflow-hidden">
-      <div className="legacy-container">
+      <div className="container">
         <div className="flex flex-wrap -mx-[15px] items-center">
           {/* Text Content */}
           <div className="w-full md:w-5/12 px-[15px] text-left mb-[60px] md:mb-0">

@@ -59,7 +59,7 @@ const AboutHero = () => {
         />
       </div>
       
-      <div className="legacy-container relative z-10 min-h-[350px] md:min-h-[480px] flex items-center justify-center">
+      <div className="container relative z-10 min-h-[350px] md:min-h-[480px] flex items-center justify-center">
         <div className="absolute inset-0 z-[-1]">
           <ParticlesProvider init={particlesInit}>
             <Particles id="tsparticles" options={particlesOptions} className="w-full h-full" />
@@ -76,18 +76,22 @@ const AboutHero = () => {
               className="text-[25px] md:text-[45px] text-white font-[100] mb-[30px] uppercase leading-[1.2]"
             >
               <span className="eyebrow block mb-[10px]">Advertising Experts in Mumbai</span>
-              Small Team. <br className="hidden md:block" />
-              Outsized Impact.
+              Meet the 20% brains <br className="hidden md:block" />
+              behind your 80% impact.
             </motion.h1>
-            <motion.p
+            <motion.div
               initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: false }}
               transition={{ duration: 0.8, delay: 1 }}
-              className="text-white uppercase tracking-[2px] text-[14px] md:text-[18px] font-[300]"
             >
-              We focus on the vital 20% that drives 80% of your growth.
-            </motion.p>
+              <a
+                href="#team-leader"
+                className="inline-block px-[16px] py-[9px] border border-white text-white rounded-full text-[15px] font-normal tracking-wide hover:bg-white hover:text-black transition-all duration-300 uppercase"
+              >
+                Our Team
+              </a>
+            </motion.div>
           </div>
         </div>
       </div>

@@ -20,7 +20,7 @@ const LocationInfo = () => {
         <div className="absolute inset-0 bg-black/75"></div>
       </div>
 
-      <div className="legacy-container relative z-10 py-20 w-full">
+      <div className="container relative z-10 py-20 w-full">
         <div className="flex flex-wrap -mx-[15px]">
           {/* Mumbai Location */}
           <div className="w-full md:w-6/12 px-[15px] mb-12 md:mb-0">

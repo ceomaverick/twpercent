@@ -14,6 +14,7 @@ export interface IntroColumn {
     client?: string;
     project?: string;
     details?: string;
+    detailsTitle?: string;
   };
   image?: string;
   className?: string; // defaults to col-md-6 or col-sm-6
@@ -141,33 +142,70 @@ export const portfolioData: Record<string, PortfolioCategory> = {
       },
       {
         introColumns: [
+          {
+            type: "image",
+            image: "/img/folio/logo/kausthubha/01-kaushubha-logo-on-th-wall.webp",
+          },
+          {
+            type: "text",
+            content: {
+              client: "Kaushubha Minerals",
+              project: "Corporate Identity Design",
+              details:
+                "For a company rooted in mineral quarrying, we crafted a down-to-earth identity that feels close to the ground it works. Drawing inspiration from the natural strata and layers of the earth, the visual system is cohesive, grounded, and built to carry the brand seamlessly from quarry sites to corporate spaces.",
+            },
+          },
+        ],
+        gallery: [
+          { src: "/img/folio/logo/kausthubha/14-kaushubha-earth-moving.webp", className: "col-sm-12" },
+          { src: "/img/folio/logo/kausthubha/02-kaushubha-business-card.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/kausthubha/03-kaushubha-office-stationary.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/kausthubha/04-kaushubha-identity-cards.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/kausthubha/05-kaushubha-coffee-mugs.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/kausthubha/06-kaushubha-circket-trophy.webp", className: "col-sm-12" },
+          { src: "/img/folio/logo/kausthubha/07-kaushubha-miner-clothes.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/kausthubha/08-kaushubha-corporate-dress.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/kausthubha/09-kaushubha-ceo.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/kausthubha/10-kaushubha-reception.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/kausthubha/11-kaushubha-metro-station.webp", className: "col-sm-12" },
+          { src: "/img/folio/logo/kausthubha/12-kaushubha-monument.webp", className: "col-sm-6" },
+          { src: "/img/folio/logo/kausthubha/13-kaushubha-site-office.webp", className: "col-sm-6" },
+        ],
+      },
+      {
+        isOdd: true,
+        introColumns: [
           { type: "image", image: "/img/folio/logo/bloom.jpg" },
           {
             type: "text",
             content: {
-              client: "Mixed Bag",
-              project: "Logo, App Logo and Icons.",
+              client: "Bloom",
+              project: "Brand Identity & Logo Design",
+              details:
+                "Crafted for the spa brand Bloom, the logo brings together delicate petals to form a serene, organic mark that embodies relaxation, renewal, and natural elegance.",
+            },
+          },
+        ],
+        gallery: [
+          { src: "/img/folio/logo/bloom-large.jpg", className: "col-sm-12" },
+        ],
+      },
+      {
+        introColumns: [
+          {
+            type: "text",
+            className: "col-sm-12 text-center",
+            content: {
+              detailsTitle: "Other client work",
               details:
                 "Efficiency in Craft. Even with modular requirements, we refuse to settle for the generic. Our goal is the surgical creation of unique, meaningful marks that exert maximum brand influence from the first point of engagement.",
             },
           },
         ],
         gallery: [
-          { src: "/img/folio/logo/bloom-large.jpg", className: "col-sm-12" },
-          { src: "/img/folio/logo/kaus.jpg", className: "col-sm-6" },
           { src: "/img/folio/logo/rashid.jpg", className: "col-sm-6" },
           { src: "/img/folio/logo/gold.jpg", className: "col-sm-6" },
-          { src: "/img/folio/logo/suttra.jpg", className: "col-sm-6" },
-          { src: "/img/folio/logo/scale.jpg", className: "col-sm-12" },
-        ],
-
-        icons: [
-          { src: "/img/folio/logo/icons/tp-balloon-new.svg", label: "Risk Management" },
-          { src: "/img/folio/logo/icons/tp-fuel-new.svg", label: "Capital Finance" },
-          { src: "/img/folio/logo/icons/tp-gear-new.svg", label: "Business Transformation" },
-          { src: "/img/folio/logo/icons/tp-global-new.svg", label: "Global Alliance" },
-          { src: "/img/folio/logo/icons/tp-human-new.svg", label: "Human Resource" },
-          { src: "/img/folio/logo/icons/tp-real-new.svg", label: "Real Estate" },
+          { src: "/img/folio/logo/scale.jpg", className: "col-sm-6" },
         ],
       },
     ],

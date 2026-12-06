@@ -44,7 +44,10 @@ export const metadata: Metadata = {
     description: "TwentyPercent is Mumbai's most effective advertising agency. We specialize in web design, branding, and strategic advertising to maximize your business results.",
   },
   icons: {
-    icon: "/favicons/favicon.ico",
+    icon: [
+      { url: "/favicons/favicon-dark.ico", media: "(prefers-color-scheme: light)" },
+      { url: "/favicons/favicon.png", media: "(prefers-color-scheme: dark)" },
+    ],
     apple: "/favicons/apple-touch-icon.png",
   },
 };

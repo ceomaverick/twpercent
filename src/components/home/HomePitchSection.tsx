@@ -12,7 +12,7 @@ import SharedReveal from "@/components/shared/SharedReveal";
 const HomePitchSection = () => {
   return (
     <section className="relative w-full text-center py-[80px] text-[#222] min-h-[570px] overflow-hidden">
-      <div className="legacy-container relative z-10 max-w-[1000px]">
+      <div className="container relative z-10 max-w-[1000px]">
         <div className="flex flex-wrap -mx-[15px]">
           <div className="w-full px-[15px]">
             <SharedReveal direction="down" delay={0.2}>

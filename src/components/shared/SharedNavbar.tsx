@@ -31,7 +31,7 @@ const SharedNavbar = () => {
 
   return (
     <header className="fixed top-0 left-0 w-full bg-white shadow-[0_0_1px_1px_#eee] h-[56px] md:h-[77px] z-[1000] flex items-center">
-      <nav className="legacy-container w-full flex items-center justify-between h-full">
+      <nav className="container w-full flex items-center justify-between h-full">
         {/* Logo */}
         <div className="flex items-center">
           <Link href="/" className="inline-block">

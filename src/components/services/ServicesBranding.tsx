@@ -12,7 +12,7 @@ import SharedReveal from "@/components/shared/SharedReveal";
 const ServicesBranding = () => {
   return (
     <section className="bg-white py-[60px] md:py-[100px]">
-      <div className="legacy-container">
+      <div className="container">
         <div className="flex flex-wrap -mx-[15px] items-center">
           <div className="w-full md:w-4/12 px-[15px]">
             <SharedReveal direction="down" delay={0.2}>

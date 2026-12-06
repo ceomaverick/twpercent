@@ -17,7 +17,7 @@ const HomeParetoSection = () => {
 
   return (
     <section className="bg-white text-center py-[60px] md:py-[100px]">
-      <div className="legacy-container">
+      <div className="container">
         <div className="flex flex-col items-center">
           <div className="w-full">
             <SharedReveal direction="down" delay={0.2} className="flex flex-col items-center">

@@ -12,7 +12,7 @@ import SharedReveal from "@/components/shared/SharedReveal";
 const ServicesWorkCTA = () => {
   return (
     <section className="bg-[#333] text-white py-[60px] md:py-[80px]">
-      <div className="legacy-container">
+      <div className="container">
         <div className="flex flex-wrap -mx-[15px] items-center">
           <div className="w-full md:w-7/12 px-[15px] mb-[40px] md:mb-0">
             <SharedReveal direction="down" delay={0.2}>

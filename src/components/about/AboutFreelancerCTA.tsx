@@ -14,7 +14,7 @@ const AboutFreelancerCTA = () => {
     <section className="relative bg-[#333] bg-[url('/img/bg/freelancer.jpg')] bg-cover bg-center text-white py-[100px] text-center overflow-hidden">
       <div className="absolute inset-0 bg-black/50 z-0"></div>
       
-      <div className="legacy-container relative z-10">
+      <div className="container relative z-10">
         <div className="flex flex-wrap -mx-[15px] justify-center">
           <div className="w-full max-w-[900px] px-[15px]">
             <SharedReveal direction="up" delay={0.2}>

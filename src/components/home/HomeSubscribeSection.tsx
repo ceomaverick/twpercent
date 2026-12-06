@@ -12,7 +12,7 @@ const HomeSubscribeSection = () => {
     <section className="relative bg-[#111] bg-[url('/img/bg/contact-bg-optimised.jpg')] bg-cover bg-center text-white py-[60px] pb-[40px] overflow-hidden">
       <div className="absolute inset-0 bg-black/40 z-0"></div>
       
-      <div className="legacy-container relative z-10">
+      <div className="container relative z-10">
         <div className="flex flex-wrap items-center -mx-[15px]">
           <div className="w-full md:w-5/12 px-[15px] mb-8 md:mb-0 text-center md:text-left">
             <p className="tracking-[1px]">

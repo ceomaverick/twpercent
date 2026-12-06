@@ -48,7 +48,7 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
                         />
                       )}
                       {col.type === "text" && col.content && (
-                        <div className="text-left mt-8 md:mt-0">
+                        <div className={`${col.className?.includes("text-center") ? "text-center" : "text-left"} mt-8 md:mt-0`}>
                           {col.content.client && (
                             <>
                               <h5 className="font-[500] text-[15px] pb-[10px] m-0 leading-[14px] uppercase text-[#111]">
@@ -71,7 +71,7 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
                             <>
                               <h5 className="font-[500] text-[15px] pb-[10px] m-0 leading-[14px] uppercase text-[#111]">
                                 <i className="ion-unlocked mr-[10px] text-[#aaa]" aria-hidden="true"></i>
-                                DETAILS
+                                {col.content.detailsTitle || "DETAILS"}
                               </h5>
                               <p className="font-[300] text-[16px] text-[#444]">{col.content.details}</p>
                             </>

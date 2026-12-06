@@ -12,10 +12,10 @@ const SharedFooter = () => {
   return (
     <>
       <footer className="bg-[#f9f9f9] py-[70px] pb-[40px] border-t border-[#eee]">
-        <div className="legacy-container">
-          <div className="flex flex-wrap -mx-[15px]">
+        <div className="container">
+          <div className="grid grid-cols-2 md:grid-cols-[3fr_3fr_2fr_2fr] gap-8">
             {/* Logo and Copyright */}
-            <div className="w-full md:w-3/12 px-[15px] text-center md:text-left mb-10 md:mb-0">
+            <div className="col-span-2 md:col-span-1 text-center md:text-left">
               <Image
                 src="/img/svg/twenty-nav-logo.svg"
                 alt="TwentyPercent Logo"
@@ -36,8 +36,8 @@ const SharedFooter = () => {
             </div>
 
             {/* Address & Contact Sections */}
-            <div className="w-full md:w-3/12 px-[15px] mb-10 md:mb-0 flex flex-wrap md:block -mx-[15px] md:mx-0">
-              <div className="w-1/2 md:w-full px-[15px] md:px-0 md:mb-8">
+            <div className="col-span-2 md:col-span-1 grid grid-cols-2 md:block gap-6">
+              <div className="md:mb-8">
                 <h5 className="font-[500] text-[#111] pb-[10px] uppercase text-[14px] tracking-[1px]">ADDRESS</h5>
                 <p className="text-[15px] font-[300] leading-[1.6] text-[#444]">
                   TWENTYPERCENT, <br />
@@ -45,7 +45,7 @@ const SharedFooter = () => {
                   Kamothe, NM 410209
                 </p>
               </div>
-              <div className="w-1/2 md:w-full px-[15px] md:px-0">
+              <div>
                 <h5 className="font-[500] text-[#111] pb-[10px] uppercase text-[14px] tracking-[1px]">CONTACT</h5>
                 <p className="text-[15px] font-[300] leading-[1.6] text-[#444]">
                   (+091) 88790 94014 <br />
@@ -56,7 +56,7 @@ const SharedFooter = () => {
             </div>
 
             {/* Navigation Links */}
-            <div className="w-1/2 md:w-3/12 px-[15px] mb-10 md:mb-0">
+            <div>
               <h5 className="font-[500] text-[#111] pb-[15px] uppercase text-[14px] tracking-[1px]">NAVIGATION</h5>
               <ul className="list-none pt-[5px]">
                 {[
@@ -75,27 +75,21 @@ const SharedFooter = () => {
               </ul>
             </div>
 
-            {/* Social Links */}
-            <div className="w-1/2 md:w-3/12 px-[15px]">
-              <h5 className="font-[500] text-[#111] pb-[15px] uppercase text-[14px] tracking-[1px]">SOCIAL</h5>
+            {/* Work Links */}
+            <div>
+              <h5 className="font-[500] text-[#111] pb-[15px] uppercase text-[14px] tracking-[1px]">PORFOLIO</h5>
               <ul className="list-none pt-[5px]">
                 {[
-                  { label: "Facebook", href: "https://www.facebook.com/20percentdesigns/", icon: "ion-social-facebook" },
-                  { label: "Instagram", href: "#", icon: "ion-social-instagram" },
-                  { label: "LinkedIn", href: "#", icon: "ion-social-linkedin" },
-                  { label: "Whatsapp", href: "#", icon: "ion-social-whatsapp" },
-                  { label: "Youtube", href: "#", icon: "ion-social-youtube" },
-                ].map((social) => (
-                  <li key={social.label} className="py-[6px]">
-                    <a
-                      href={social.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-[#444] font-[400] text-[15px] hover:text-black transition-colors flex items-center"
-                    >
-                      <i className={`${social.icon} mr-[12px] text-[18px] opacity-70`} aria-hidden="true"></i>
-                      {social.label}
-                    </a>
+                  { label: "Websites", href: "/work/websites" },
+                  { label: "Identity", href: "/work/identity" },
+                  { label: "Print", href: "/work/print" },
+                  { label: "Brochure", href: "/work/brochure" },
+                  { label: "Exploits", href: "/work/exploits" },
+                ].map((work) => (
+                  <li key={work.href} className="py-[6px]">
+                    <Link href={work.href} className="text-[#444] font-[400] text-[15px] hover:text-black transition-colors">
+                      {work.label}
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -105,7 +99,7 @@ const SharedFooter = () => {
       </footer>
 
       <div className="bg-[#eee] border-t border-[#e5e5e5]">
-        <div className="legacy-container">
+        <div className="container">
           <div className="flex flex-wrap text-center md:text-left">
             <div className="w-full md:w-1/2">
               <p className="text-[#666] text-[13px] py-[20px]">Disclaimer | Privacy Policy | Terms of use | Sitemap</p>
