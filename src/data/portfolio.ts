@@ -114,6 +114,11 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           { src: "/images/work/identity/iq-web.jpg", className: "col-sm-12" },
           { src: "/images/work/identity/iq-phone.jpg", className: "col-sm-6" },
           { src: "/images/work/identity/iq-usb.jpg", className: "col-sm-6" },
+          { src: "/images/work/identity/iq-card-v2.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/iq-cup.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/iq-bag.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/iq-umbrella.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/iq-billboard.webp", className: "col-sm-12" },
         ],
       },
       {
