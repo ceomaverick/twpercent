@@ -14,6 +14,7 @@ import { loadSlim } from "@tsparticles/slim";
 import { type ISourceOptions, type Engine } from "@tsparticles/engine";
 
 import Image from "next/image";
+import { scrollToSection } from "@/utils/scrollToSection";
 
 const particlesInit = async (engine: Engine) => {
   await loadSlim(engine);
@@ -87,6 +88,7 @@ const ServicesHero = () => {
             >
               <a
                 href="#digital-design"
+                onClick={(e) => scrollToSection(e, "digital-design")}
                 className="inline-block px-[16px] py-[9px] border border-white text-white rounded-full text-[15px] font-normal tracking-wide hover:bg-white hover:text-black transition-all duration-300 uppercase"
               >
                 Our Services

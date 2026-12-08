@@ -16,7 +16,7 @@ const HomeParetoSection = () => {
   const [isExpanded, setIsExpanded] = useState(false);
 
   return (
-    <section className="bg-white text-center py-[60px] md:py-[100px]">
+    <section id="pareto" className="bg-white text-center py-[60px] md:py-[100px] scroll-mt-[56px] md:scroll-mt-[77px]">
       <div className="container">
         <div className="flex flex-col items-center">
           <div className="w-full">

@@ -55,7 +55,7 @@ const WorkPortfolioGrid = () => {
   ];
 
   return (
-    <section className="py-20 overflow-hidden">
+    <section id="portfolio-grid" className="py-20 overflow-hidden scroll-mt-[56px] md:scroll-mt-[77px]">
       <div className="container mx-auto px-4 md:px-0">
         {portfolioItems.map((item, index) => (
           <WorkPortfolioItem key={index} {...item} />

@@ -11,7 +11,7 @@ import SharedReveal from "@/components/shared/SharedReveal";
 
 const LocationInfo = () => {
   return (
-    <section className="relative w-full min-h-[400px] flex items-center overflow-hidden">
+    <section id="offices" className="relative w-full min-h-[400px] flex items-center overflow-hidden scroll-mt-[56px] md:scroll-mt-[77px]">
       {/* Background Image with Monochromatic Overlay */}
       <div 
         className="absolute inset-0 z-0 bg-cover bg-center grayscale contrast-125"

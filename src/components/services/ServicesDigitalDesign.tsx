@@ -11,7 +11,7 @@ import SharedReveal from "@/components/shared/SharedReveal";
 
 const ServicesDigitalDesign = () => {
   return (
-    <section className="bg-white py-[60px] md:py-[100px]">
+    <section id="digital-design" className="bg-white py-[60px] md:py-[100px] scroll-mt-[56px] md:scroll-mt-[77px]">
       <div className="container">
         <div className="flex flex-wrap -mx-[15px] items-center">
           <div className="w-full md:w-4/12 px-[15px] mb-[60px] md:mb-0">
