@@ -12,45 +12,45 @@ const WorkPortfolioGrid = () => {
   const portfolioItems = [
     {
       title: "CORPORATE IDENTITY",
-      description: "GIZ Germany, AgriPro Industries, Emson and other clients.",
+      description: "Brand systems for GIZ, AgriPro & more.",
       imageSrc: "/images/work/identity.jpg",
       href: "/work/logo",
       isReversed: false,
     },
     {
       title: "BROCHURES AND CATALOGUES",
-      description: "Corporate Profile and Reports",
+      description: "Print & digital profiles that convert.",
       imageSrc: "/images/work/brochure.jpg",
       href: "/work/brochure",
       isReversed: true,
     },
     {
       title: "WEB DESIGN, SEO & SMM",
-      description: "Websites, FB Campaign, Adwords and SEO",
+      description: "Websites, search, and social growth.",
       imageSrc: "/images/work/web.jpg",
       href: "/work/websites",
       isReversed: false,
     },
     {
       title: "PRINT MAINSTREAM",
-      description: "Corporate Profile and Reports",
+      description: "Editorial, packaging, and campaign print.",
       imageSrc: "/images/work/print.jpg",
       href: "/work/print",
       isReversed: true,
     },
     {
       title: "MARKETING COLLATERAL",
-      description: "Food Catalogue",
+      description: "Sales decks and brand touchpoints.",
       imageSrc: "/images/work/collateral.jpg",
       href: "/work/collateral",
       isReversed: false,
     },
     {
       title: "CREATIVE EXPLOITS",
-      description: "Corporate Profile and Reports",
+      description: "Bold concepts and visual storytelling.",
       imageSrc: "/images/work/exploit.jpg",
       href: "/work/exploits",
-      isReversed: false,
+      isReversed: true,
     },
   ];
 

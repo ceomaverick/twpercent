@@ -192,6 +192,27 @@ export const portfolioData: Record<string, PortfolioCategory> = {
       },
       {
         introColumns: [
+          { type: "image", image: "/images/work/identity/stratum.webp" },
+          {
+            type: "text",
+            content: {
+              client: "Stratum",
+              project: "Brand Identity & Logo Design",
+              details:
+                "Crafted for Stratum, an orthopedic support brand offering knee caps, cervical collars, wrist bands, and back bands, the identity pairs a clean, interlocking structural mark with modern typography built for clarity and trust.",
+            },
+          },
+        ],
+        gallery: [
+          { src: "/images/work/identity/stratum-large-v2.webp", className: "col-sm-12" },
+          { src: "/images/work/identity/stratum-packaging.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/stratum-wristband.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/stratum-backband.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/stratum-sleeve.webp", className: "col-sm-6" },
+        ],
+      },
+      {
+        introColumns: [
           {
             type: "text",
             className: "col-sm-12 text-center",

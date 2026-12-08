@@ -48,7 +48,7 @@ const AboutHero = () => {
     >
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/backgrounds/about-bg.jpg"
+          src="/images/backgrounds/about-bg.webp"
           alt="About TwentyPercent Designs"
           fill
           priority

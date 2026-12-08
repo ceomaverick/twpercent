@@ -39,7 +39,7 @@ const AboutTeamLeader = () => {
           </div>
           <div className="w-full md:w-7/12 px-[15px]">
             <div className="md:ml-[25px]">
-              <h2 className="text-black text-[20px] md:text-[24px] font-[500] pb-[20px] leading-[1.3] text-[#111] uppercase tracking-wide">
+              <h2 className="text-black text-xl md:text-2xl font-[500] pb-[20px] leading-[1.3] text-[#111] uppercase tracking-wide">
                 Avinash Deshmukh | <span className="text-[#999] font-[300] normal-case text-[0.75em]">Creative Lead & Tech Nerd</span>
               </h2>
               <p className="pb-[20px] text-[17px] leading-[1.7] text-[#444]">

@@ -26,8 +26,6 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
             <div className="flex flex-wrap -mx-[15px]">
               {/* Introduction Columns */}
               {section.introColumns.map((col, i) => {
-                const isFirst = i === 0;
-                
                 // Map col-sm-6 etc to Tailwind
                 let colW = "md:w-1/2";
                 if (col.className?.includes("col-sm-12")) colW = "w-full";
@@ -51,8 +49,11 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
                         <div className={`${col.className?.includes("text-center") ? "text-center" : "text-left"} mt-8 md:mt-0`}>
                           {col.content.client && (
                             <>
-                              <h5 className="font-[500] text-[15px] pb-[10px] m-0 leading-[14px] uppercase text-[#111]">
-                                <i className="ion-android-contact mr-[10px] text-[#aaa]" aria-hidden="true"></i>
+                              <h5 className="inline-flex items-center gap-2 font-[500] text-[15px] pb-[10px] m-0 leading-[14px] uppercase text-[#111]">
+                                <svg className="w-4 h-4 text-[#999] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                                  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                                  <circle cx="12" cy="7" r="4" />
+                                </svg>
                                 CLIENT
                               </h5>
                               <p className="mb-6 font-[300] text-[16px] text-[#444]">{col.content.client}</p>
@@ -60,8 +61,11 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
                           )}
                           {col.content.project && (
                             <>
-                              <h5 className="font-[500] text-[15px] pb-[10px] m-0 leading-[14px] uppercase text-[#111]">
-                                <i className="ion-trophy mr-[10px] text-[#aaa]" aria-hidden="true"></i>
+                              <h5 className="inline-flex items-center gap-2 font-[500] text-[15px] pb-[10px] m-0 leading-[14px] uppercase text-[#111]">
+                                <svg className="w-4 h-4 text-[#999] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                                  <rect width="20" height="14" x="2" y="7" rx="2" ry="2" />
+                                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                                </svg>
                                 PROJECT
                               </h5>
                               <p className="mb-6 font-[300] text-[16px] text-[#444]">{col.content.project}</p>
@@ -69,8 +73,13 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
                           )}
                           {col.content.details && (
                             <>
-                              <h5 className="font-[500] text-[15px] pb-[10px] m-0 leading-[14px] uppercase text-[#111]">
-                                <i className="ion-unlocked mr-[10px] text-[#aaa]" aria-hidden="true"></i>
+                              <h5 className="inline-flex items-center gap-2 font-[500] text-[15px] pb-[10px] m-0 leading-[14px] uppercase text-[#111]">
+                                <svg className="w-4 h-4 text-[#999] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                                  <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+                                  <polyline points="14 2 14 8 20 8" />
+                                  <line x1="16" x2="8" y1="13" y2="13" />
+                                  <line x1="16" x2="8" y1="17" y2="17" />
+                                </svg>
                                 {col.content.detailsTitle || "DETAILS"}
                               </h5>
                               <p className="font-[300] text-[16px] text-[#444]">{col.content.details}</p>

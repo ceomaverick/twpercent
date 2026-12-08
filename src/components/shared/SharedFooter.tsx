@@ -102,7 +102,13 @@ const SharedFooter = () => {
         <div className="container">
           <div className="flex flex-wrap text-center md:text-left">
             <div className="w-full md:w-1/2">
-              <p className="text-[#666] text-[13px] py-[20px]">Disclaimer | Privacy Policy | Terms of use | Sitemap</p>
+              <p className="text-[#666] text-[13px] py-[20px]">
+                <Link href="/disclaimer" className="hover:text-white transition-colors">Disclaimer</Link>
+                {" | "}
+                <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
+                {" | "}
+                <Link href="/terms-of-use" className="hover:text-white transition-colors">Terms of use</Link>
+              </p>
             </div>
             <div className="w-full md:w-1/2 text-center md:text-right">
               <p className="text-[#666] text-[13px] py-[20px]">

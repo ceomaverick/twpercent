@@ -3,7 +3,6 @@ import { Work_Sans } from "next/font/google";
 import SharedNavbar from "@/components/shared/SharedNavbar";
 import SharedFooter from "@/components/shared/SharedFooter";
 import SharedLoader from "@/components/shared/SharedLoader";
-import SharedFloatingNav from "@/components/shared/SharedFloatingNav";
 import { LoadingProvider } from "@/context/LoadingContext";
 import "./globals.css";
 
@@ -100,10 +99,6 @@ export default function RootLayout({
   return (
     <html lang="en" className={workSans.variable}>
       <head>
-        <link
-          rel="stylesheet"
-          href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

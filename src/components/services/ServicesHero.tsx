@@ -48,7 +48,7 @@ const ServicesHero = () => {
     >
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/backgrounds/services-dark-bg-optimised.jpg"
+          src="/images/backgrounds/services-dark-bg-optimised.webp"
           alt="Services - TwentyPercent Designs"
           fill
           priority
