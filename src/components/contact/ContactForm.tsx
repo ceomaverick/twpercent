@@ -22,7 +22,7 @@ const ContactForm = () => {
               <p className="mb-[30px]">
                 Stop the clutter. Whether you’re scaling a legacy anchor or 
                 launching a disruptive startup, we are the tactical partner 
-                for your next market-entry. Your roadmap to effectiveness 
+                for your next market entry. Your roadmap to effectiveness 
                 starts with a single, high-intent conversation. We are the 
                 people to have on your speed dial.
               </p>

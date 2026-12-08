@@ -30,7 +30,7 @@ const HomeParetoSection = () => {
                 decoding="async"
               />
               <h2 className="text-black text-[24px] font-[500] uppercase leading-[1.3] mt-[3rem]">
-                Not just a clever name— <br className="hidden md:block" />
+                Not just a clever name—<br className="hidden md:block" />
                 a strategic operating principle.
               </h2>
 
@@ -78,11 +78,11 @@ const HomeParetoSection = () => {
                       },
                       {
                         title: "Strategic SEO",
-                        desc: "Stop chasing a thousand keywords. We own the 20% of search terms that capture 80% of market intent—delivering results where it actually moves the needle."
+                        desc: "Stop chasing a thousand keywords. We own the 20% of search terms that capture 80% of market intent—delivering results that actually move the needle."
                       },
                       {
                         title: "High-Octane Content",
-                        desc: "Most content gets ignored. We craft the 20% of messaging that speaks directly to your customer's core needs. Pure signal, zero fluff, maximum retention."
+                        desc: "Most content gets ignored. We craft the 20% of messaging that speaks directly to your customers' core needs. Pure signal, zero fluff, maximum retention."
                       }
                     ].map((item, i) => (
                       <div key={i} className="w-full md:w-1/3 px-[15px] mb-[40px] md:mb-0">

@@ -23,7 +23,7 @@ const ServicesDigitalDesign = () => {
                 </svg>
               </div>
               <p className="text-[17px] leading-[1.7] text-[#444]">
-                A great interface isn&apos;t just accessible—it converts. We design
+                A great interface isn&apos;t just intuitive—it converts. We design
                 digital experiences that turn casual visitors into loyal
                 customers on any screen.
               </p>

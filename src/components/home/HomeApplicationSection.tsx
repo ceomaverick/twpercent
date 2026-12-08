@@ -28,7 +28,7 @@ const HomeApplicationSection = () => {
       href: "/services",
     },
     {
-      title: "BROCHURES & CATALOGUES",
+      title: "BROCHURES & CATALOGS",
       icon: "/icons/pic-optimised.png",
       width: 32,
       height: 32,
@@ -70,7 +70,7 @@ const HomeApplicationSection = () => {
               </h2>
               <p>
                 We help clients pinpoint the critical factors that drive
-                campaign success. Backed by market data and insights,
+                campaign success. Backed by market data and research,
                 TwentyPercent&apos;s methodology turns those insights into a
                 focused strategy—maximizing results with minimal effort.
               </p>

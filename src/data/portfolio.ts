@@ -269,7 +269,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             className: "col-sm-6",
             content: {
               client: "AgriPro Asia, Mumbai and Muscat.",
-              project: "Food Catalogue and Leaflets",
+              project: "Food Catalog and Leaflets",
             },
           },
           {
@@ -277,7 +277,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             className: "col-sm-6",
             content: {
               details:
-                "AgriPro is a community-led food chain disruptor. We moved beyond typical EXIM catalogs to engineer a visually-inspiring coffee table book. This high-octane literature delivers deep technical information through a premium aesthetic, proving that industrial food chain experts can dominate through world-class design.",
+                "AgriPro is a community-led food chain disruptor. We moved beyond typical EXIM catalogs to engineer a visually inspiring coffee table book. This high-octane literature delivers deep technical information through a premium aesthetic, proving that industrial food chain experts can dominate through world-class design.",
             },
           },
         ],
@@ -518,7 +518,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             className: "col-sm-6",
             content: {
               client: "IQ Smarthomes, Mumbai.",
-              project: "Web Design, SEO and Maintainence.",
+              project: "Web Design, SEO and Maintenance.",
             },
           },
           {
@@ -735,7 +735,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             className: "col-sm-6",
             content: {
               details:
-                "The Future of the North. We brought the 'Silicon Valley' aesthetic to a regional regional market, engineering a digital-first visual system for a physical landscape. The campaign signaled a definitive shift in the region's stature, positioning Doon IT City as the epicenter of a new technological era.",
+                "The Future of the North. We brought the 'Silicon Valley' aesthetic to a regional market, engineering a digital-first visual system for a physical landscape. The campaign signaled a definitive shift in the region's stature, positioning Doon IT City as the epicenter of a new technological era.",
             },
           },
         ],
@@ -883,7 +883,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             className: "col-sm-6",
             content: {
               details:
-                "Neil French Style Narrative. For Tata Aria, we tackled the 'Safety vs. Fate' paradox. With the headline 'Engineers design the car, God gets all the credit,' we engineered a provocative tribute to structural integrity—reminding drivers that survival is a triumph of engineering precision, delivered with a sophisticated, world-class copy edge.",
+                "Neil French-Style Narrative. For Tata Aria, we tackled the 'Safety vs. Fate' paradox. With the headline 'Engineers design the car, God gets all the credit,' we engineered a provocative tribute to structural integrity—reminding drivers that survival is a triumph of engineering precision, delivered with a sophisticated, world-class copy edge.",
             },
           },
         ],

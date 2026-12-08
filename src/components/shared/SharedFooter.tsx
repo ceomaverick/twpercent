@@ -49,7 +49,7 @@ const SharedFooter = () => {
                 <h5 className="font-[500] text-[#111] pb-[10px] uppercase text-[14px] tracking-[1px]">CONTACT</h5>
                 <p className="text-[15px] font-[300] leading-[1.6] text-[#444]">
                   (+091) 88790 94014 <br />
-                  (+091) 98333 43388 <br />
+                  (+091) 98339 43688 <br />
                   <span className="mt-1 block">info@twentypercent.in</span>
                 </p>
               </div>
@@ -77,7 +77,7 @@ const SharedFooter = () => {
 
             {/* Work Links */}
             <div>
-              <h5 className="font-[500] text-[#111] pb-[15px] uppercase text-[14px] tracking-[1px]">PORFOLIO</h5>
+              <h5 className="font-[500] text-[#111] pb-[15px] uppercase text-[14px] tracking-[1px]">PORTFOLIO</h5>
               <ul className="list-none pt-[5px]">
                 {[
                   { label: "Websites", href: "/work/websites" },
@@ -107,7 +107,7 @@ const SharedFooter = () => {
                 {" | "}
                 <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
                 {" | "}
-                <Link href="/terms-of-use" className="hover:text-white transition-colors">Terms of use</Link>
+                <Link href="/terms-of-use" className="hover:text-white transition-colors">Terms of Use</Link>
               </p>
             </div>
             <div className="w-full md:w-1/2 text-center md:text-right">

@@ -18,7 +18,7 @@ const WorkPortfolioGrid = () => {
       isReversed: false,
     },
     {
-      title: "BROCHURES AND CATALOGUES",
+      title: "BROCHURES AND CATALOGS",
       description: "Print & digital profiles that convert.",
       imageSrc: "/images/work/brochure.jpg",
       href: "/work/brochure",

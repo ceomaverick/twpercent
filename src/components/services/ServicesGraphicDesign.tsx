@@ -46,7 +46,7 @@ const ServicesGraphicDesign = () => {
             <SharedReveal direction="down" delay={0.4}>
               <h4 className="text-[18px] font-medium mb-[15px] uppercase text-[#222]">CREATIVE DESIGN</h4>
               <p>
-                Good design isn&apos;t decoration—it&apos;s authority. Whether launching
+                Good design isn&apos;t decoration—it&apos;s authority. Whether you&apos;re launching
                 from scratch or refreshing an established brand, we build visual
                 systems that command trust at first glance.
               </p>
