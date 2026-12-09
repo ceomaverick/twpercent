@@ -123,7 +123,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
       },
       {
         introColumns: [
-          { type: "image", image: "/images/work/identity/suruchi/Suruchi-bottle.webp" },
+          { type: "image", image: "/images/work/identity/suruchi/suruchi-milk.webp" },
           {
             type: "text",
             content: {
@@ -135,10 +135,10 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/images/work/identity/suruchi/suruchi-milk.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/suruchi/Suruchi-bottle.webp", className: "col-sm-6" },
           { src: "/images/work/identity/suruchi/Suruchi-ghee.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/suruchi/Suruchi-tetra.webp", className: "col-sm-12" },
-          { src: "/images/work/identity/suruchi/Suruchi-identity.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/suruchi/Suruchi-identity.webp", className: "col-sm-12" },
+          { src: "/images/work/identity/suruchi/Suruchi-tetra.webp", className: "col-sm-6" },
           { src: "/images/work/identity/suruchi/Suruchi-coller.webp", className: "col-sm-6" },
           { src: "/images/work/identity/suruchi/Suruchi-kiosk.webp", className: "col-sm-6" },
           { src: "/images/work/identity/suruchi/Suruchi-person.webp", className: "col-sm-6" },
@@ -422,7 +422,36 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/images/work/web/vedas-unbound.webp", className: "col-sm-12" }],
+        gallery: [{ src: "/images/work/web/vedas-unbound-02.jpg", className: "col-sm-12" }],
+      },
+      {
+        introColumns: [
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              client: "Funding Turkey",
+              project: "Web Design & Digital Strategy",
+            },
+          },
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              details:
+                "Own a Piece of History and the Future. For Funding Turkey, we designed a web experience that blends patriotic Turkish pride with a modern tourism sensibility to attract global investors to the Citizenship by Investment (CBI) program. Pairing bold crimson accents and sweeping views of Istanbul and Cappadocia with clear investment pathways, the site turns complex real estate and fund options into an inspiring, high-trust journey.",
+            },
+          },
+        ],
+        gallery: [
+          { src: "/images/work/web/funding-turkey.jpg", className: "col-sm-12" },
+          { src: "/images/work/web/funding-turkey-02.png", className: "col-sm-6" },
+          { src: "/images/work/web/funding-turkey-03.png", className: "col-sm-6" },
+          { src: "/images/work/web/funding-turkey-05.png", className: "col-sm-6" },
+          { src: "/images/work/web/funding-turkey-04.png", className: "col-sm-6" },
+          { src: "/images/work/web/funding-turkey-06.png", className: "col-sm-6" },
+          { src: "/images/work/web/funding-turkey-07.png", className: "col-sm-6" },
+        ],
       },
       {
         introColumns: [
@@ -502,6 +531,31 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             type: "text",
             className: "col-sm-6",
             content: {
+              client: "Sonra Wellness.",
+              project: "Web Design and Development.",
+            },
+          },
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              details:
+                "Crafting a sanctuary of calm online. For Sonra Wellness, we translated the brand's essence of peace, beauty, and serenity into an intuitive UI/UX—pairing warm, unhurried typography with spacious, restorative layouts that invite visitors to breathe and begin their journey with ease.",
+            },
+          },
+        ],
+        gallery: [
+          { src: "/images/work/web/sonra-wellness.webp", className: "col-sm-12" },
+          { src: "/images/work/web/sonra-wellness-02.webp", className: "col-sm-6" },
+          { src: "/images/work/web/sonra-wellness-03.webp", className: "col-sm-6" },
+        ],
+      },
+      {
+        introColumns: [
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
               client: "Pacific Habitats, Mumbai.",
               project: "Web Design, SEO and Maintenance",
             },
@@ -534,7 +588,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/images/work/web/iq-web.jpg", className: "col-sm-12" }],
+        gallery: [{ src: "/images/work/web/iq-web-hi.png", className: "col-sm-12" }],
       },
       {
         isOdd: true,
@@ -559,6 +613,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
         gallery: [{ src: "/images/work/web/raghu_web.jpg", className: "col-sm-12" }],
       },
       {
+        isOdd: true,
         introColumns: [
           {
             type: "text",
@@ -579,7 +634,6 @@ export const portfolioData: Record<string, PortfolioCategory> = {
         gallery: [{ src: "/images/work/web/agri-web.jpg", className: "col-sm-12" }],
       },
       {
-        isOdd: true,
         introColumns: [
           {
             type: "text",
@@ -601,6 +655,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
         gallery: [{ src: "/images/work/web/radix-web.jpg", className: "col-sm-12" }],
       },
       {
+        isOdd: true,
         introColumns: [
           {
             type: "text",

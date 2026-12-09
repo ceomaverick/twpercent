@@ -40,6 +40,7 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
                           alt="Portfolio Image"
                           width={800}
                           height={600}
+                          quality={95}
                           className="block max-w-full h-auto"
                           style={{ height: 'auto' }}
                           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 800px"
@@ -123,6 +124,7 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
                         alt="Portfolio Gallery Image"
                         width={1200}
                         height={800}
+                        quality={95}
                         className="block max-w-full h-auto"
                         style={{ height: 'auto' }}
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1200px"
