@@ -447,10 +447,6 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           { src: "/images/work/web/funding-turkey.jpg", className: "col-sm-12" },
           { src: "/images/work/web/funding-turkey-02.png", className: "col-sm-6" },
           { src: "/images/work/web/funding-turkey-03.png", className: "col-sm-6" },
-          { src: "/images/work/web/funding-turkey-05.png", className: "col-sm-6" },
-          { src: "/images/work/web/funding-turkey-04.png", className: "col-sm-6" },
-          { src: "/images/work/web/funding-turkey-06.png", className: "col-sm-6" },
-          { src: "/images/work/web/funding-turkey-07.png", className: "col-sm-6" },
         ],
       },
       {
@@ -569,6 +565,40 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [{ src: "/images/work/web/pacific-habitats-01.jpg", className: "col-sm-12" }],
+      },
+      {
+        introColumns: [
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              client: "GHG (Green Hill Group), Siliguri.",
+              project: "Web Design, Luxury Real Estate UX & Editorial Architecture.",
+            },
+          },
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              details:
+                "Rise Above the Rush, Settle Into Stillness. For Green Hill Group (GHG), we crafted a serene, editorial real estate experience tailored to luxury homes and architectural spaces across Siliguri. Pairing refined serif typography and a forest-green-and-ivory palette with an intuitive property directory, design philosophy showcase, and architectural insights, the platform turns property discovery into a calm, high-trust journey.",
+            },
+          },
+        ],
+        gallery: [
+          {
+            src: "/images/work/web/ghg/ghg-mockup-v2.jpg",
+            className: "col-sm-12",
+          },
+          {
+            src: "/images/work/web/ghg/et.png",
+            className: "col-sm-6",
+          },
+          {
+            src: "/images/work/web/ghg/et2.png",
+            className: "col-sm-6",
+          },
+        ],
       },
       {
         introColumns: [
