@@ -527,8 +527,8 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             type: "text",
             className: "col-sm-6",
             content: {
-              client: "Sonra Wellness.",
-              project: "Web Design and Development.",
+              client: "GHG (Green Hill Group), Siliguri.",
+              project: "Web Design, Luxury Real Estate UX & Editorial Architecture.",
             },
           },
           {
@@ -536,14 +536,23 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             className: "col-sm-6",
             content: {
               details:
-                "Crafting a sanctuary of calm online. For Sonra Wellness, we translated the brand's essence of peace, beauty, and serenity into an intuitive UI/UX—pairing warm, unhurried typography with spacious, restorative layouts that invite visitors to breathe and begin their journey with ease.",
+                "Rise Above the Rush, Settle Into Stillness. For Green Hill Group (GHG), we crafted a serene, editorial real estate experience tailored to luxury homes and architectural spaces across Siliguri. Pairing refined serif typography and a forest-green-and-ivory palette with an intuitive property directory, design philosophy showcase, and architectural insights, the platform turns property discovery into a calm, high-trust journey.",
             },
           },
         ],
         gallery: [
-          { src: "/images/work/web/sonra-wellness.webp", className: "col-sm-12" },
-          { src: "/images/work/web/sonra-wellness-02.webp", className: "col-sm-6" },
-          { src: "/images/work/web/sonra-wellness-03.webp", className: "col-sm-6" },
+          {
+            src: "/images/work/web/ghg/ghg-mockup-v2.jpg",
+            className: "col-sm-12",
+          },
+          {
+            src: "/images/work/web/ghg/et.png",
+            className: "col-sm-6",
+          },
+          {
+            src: "/images/work/web/ghg/et2.png",
+            className: "col-sm-6",
+          },
         ],
       },
       {
@@ -572,8 +581,8 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             type: "text",
             className: "col-sm-6",
             content: {
-              client: "GHG (Green Hill Group), Siliguri.",
-              project: "Web Design, Luxury Real Estate UX & Editorial Architecture.",
+              client: "Sonra Wellness.",
+              project: "Web Design and Development.",
             },
           },
           {
@@ -581,23 +590,14 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             className: "col-sm-6",
             content: {
               details:
-                "Rise Above the Rush, Settle Into Stillness. For Green Hill Group (GHG), we crafted a serene, editorial real estate experience tailored to luxury homes and architectural spaces across Siliguri. Pairing refined serif typography and a forest-green-and-ivory palette with an intuitive property directory, design philosophy showcase, and architectural insights, the platform turns property discovery into a calm, high-trust journey.",
+                "Crafting a sanctuary of calm online. For Sonra Wellness, we translated the brand's essence of peace, beauty, and serenity into an intuitive UI/UX—pairing warm, unhurried typography with spacious, restorative layouts that invite visitors to breathe and begin their journey with ease.",
             },
           },
         ],
         gallery: [
-          {
-            src: "/images/work/web/ghg/ghg-mockup-v2.jpg",
-            className: "col-sm-12",
-          },
-          {
-            src: "/images/work/web/ghg/et.png",
-            className: "col-sm-6",
-          },
-          {
-            src: "/images/work/web/ghg/et2.png",
-            className: "col-sm-6",
-          },
+          { src: "/images/work/web/sonra-wellness.webp", className: "col-sm-12" },
+          { src: "/images/work/web/sonra-wellness-02.webp", className: "col-sm-6" },
+          { src: "/images/work/web/sonra-wellness-03.webp", className: "col-sm-6" },
         ],
       },
       {
