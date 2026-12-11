@@ -648,7 +648,11 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/images/work/web/raghu_web.jpg", className: "col-sm-12" }],
+        gallery: [
+          { src: "/images/work/web/raghu_web_new.jpg", className: "col-sm-12" },
+          { src: "/images/work/web/raghu_web_2.jpg", className: "col-sm-6" },
+          { src: "/images/work/web/raghu_web_3.png", className: "col-sm-6" },
+        ],
       },
       {
         isOdd: true,
@@ -690,7 +694,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/images/work/web/radix-web.jpg", className: "col-sm-12" }],
+        gallery: [{ src: "/images/work/web/radix-web-v2.jpg", className: "col-sm-12" }],
       },
       {
         isOdd: true,
