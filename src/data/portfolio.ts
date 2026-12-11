@@ -494,7 +494,13 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/images/work/web/isthetique.webp", className: "col-md-12" }],
+        gallery: [
+          { src: "/images/work/web/isthetique-03.jpg", className: "col-sm-12" },
+          { src: "/images/work/web/isthetique-04.jpg", className: "col-sm-6" },
+          { src: "/images/work/web/isthetique-05.jpg", className: "col-sm-6" },
+          { src: "/images/work/web/isthetique-06.jpg", className: "col-sm-6" },
+          { src: "/images/work/web/isthetique-07.jpg", className: "col-sm-6" },
+        ],
       },
       {
         introColumns: [
@@ -517,8 +523,10 @@ export const portfolioData: Record<string, PortfolioCategory> = {
         ],
         gallery: [
           { src: "/images/work/web/fahrenheit-clinic-01.png", className: "col-sm-12" },
-          { src: "/images/work/web/fahrenheit-clinic-02.jpg", className: "col-sm-6" },
-          { src: "/images/work/web/fahrenheit-clinic-03.jpg", className: "col-sm-6" },
+          { src: "/images/work/web/fahrenheit-clinic-04.jpg", className: "col-sm-6" },
+          { src: "/images/work/web/fahrenheit-clinic-05.jpg", className: "col-sm-6" },
+          { src: "/images/work/web/fahrenheit-clinic-08.jpg", className: "col-sm-6" },
+          { src: "/images/work/web/fahrenheit-clinic-09.jpg", className: "col-sm-6" },
         ],
       },
       {
@@ -703,7 +711,11 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/images/work/web/nav-web-v2.jpg", className: "col-sm-12" }],
+        gallery: [
+          { src: "/images/work/web/navinya-arts-web-v2.jpg", className: "col-sm-12" },
+          { src: "/images/work/web/navinya-arts-detail.jpg", className: "col-sm-6" },
+          { src: "/images/work/web/navinya-arts-collection.jpg", className: "col-sm-6" },
+        ],
       },
     ],
   },
