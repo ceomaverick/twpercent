@@ -516,7 +516,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/images/work/web/fahrenheit-clinic-01.jpg", className: "col-sm-12" },
+          { src: "/images/work/web/fahrenheit-clinic-01.png", className: "col-sm-12" },
           { src: "/images/work/web/fahrenheit-clinic-02.jpg", className: "col-sm-6" },
           { src: "/images/work/web/fahrenheit-clinic-03.jpg", className: "col-sm-6" },
         ],
@@ -542,15 +542,15 @@ export const portfolioData: Record<string, PortfolioCategory> = {
         ],
         gallery: [
           {
-            src: "/images/work/web/ghg/ghg-mockup-v2.jpg",
+            src: "/images/work/web/ghg-mockup-v2.jpg",
             className: "col-sm-12",
           },
           {
-            src: "/images/work/web/ghg/et.png",
+            src: "/images/work/web/et.png",
             className: "col-sm-6",
           },
           {
-            src: "/images/work/web/ghg/et2.png",
+            src: "/images/work/web/et2.png",
             className: "col-sm-6",
           },
         ],
@@ -703,7 +703,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/images/work/web/nav-web.jpg", className: "col-sm-12" }],
+        gallery: [{ src: "/images/work/web/nav-web-v2.jpg", className: "col-sm-12" }],
       },
     ],
   },
