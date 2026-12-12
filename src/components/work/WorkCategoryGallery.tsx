@@ -122,6 +122,8 @@ const WorkCategoryGallery = ({ sections, useDirectSizes = true }: WorkCategoryGa
               {/* Gallery */}
               {section.gallery.map((img, i) => {
                 const isSingleImage = section.gallery.length === 1;
+                const hasIntroImage = section.introColumns.some((c) => c.type === "image");
+                const isMobileLeadImage = !hasIntroImage && i === 0;
                 
                 let colW = "md:w-1/2";
                 if (isSingleImage || img.className?.includes("col-sm-12")) {
@@ -132,12 +134,18 @@ const WorkCategoryGallery = ({ sections, useDirectSizes = true }: WorkCategoryGa
                   colW = "md:w-1/4";
                 }
                 
-                const mt = img.className?.includes("s-t30") ? "mt-[30px]" : "mt-[50px]";
+                const desktopMt = img.className?.includes("s-t30") ? "md:mt-[30px]" : "md:mt-[50px]";
+                const mt = isMobileLeadImage
+                  ? `mt-0 ${desktopMt}`
+                  : img.className?.includes("s-t30")
+                    ? "mt-[30px]"
+                    : "mt-[50px]";
+                const orderClass = isMobileLeadImage ? "order-[-2] md:order-none" : "";
                 
                 return (
                   <div
                     key={i}
-                    className={`relative px-[15px] ${colW} ${mt}`}
+                    className={`relative px-[15px] ${colW} ${mt} ${orderClass}`}
                   >
                     <SharedReveal direction="up" delay={0.15 + (i % 4) * 0.05}>
                       {useDirectSizes ? (
