@@ -694,7 +694,13 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/images/work/web/radix-web-v2.jpg", className: "col-sm-12" }],
+        gallery: [
+          { src: "/images/work/web/radix-web-v2.jpg", className: "col-sm-12" },
+          { src: "/images/work/web/radix-web-02.webp", className: "col-sm-6" },
+          { src: "/images/work/web/radix-web-03.webp", className: "col-sm-6" },
+          { src: "/images/work/web/radix-web-04.webp", className: "col-sm-6" },
+          { src: "/images/work/web/radix-web-05.webp", className: "col-sm-6" },
+        ],
       },
       {
         isOdd: true,

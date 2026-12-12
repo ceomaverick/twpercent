@@ -11,22 +11,23 @@ import SharedReveal from "@/components/shared/SharedReveal";
 
 const ServicesGraphicDesign = () => {
   return (
-    <section className="bg-[#eee] py-[60px] md:py-[100px]">
+    <section className="bg-[#eee] pt-[60px] pb-[60px] md:pt-0 md:pb-[100px]">
       <div className="container">
         <div className="flex flex-wrap -mx-[15px] items-center">
-          <div className="w-full md:w-7/12 px-[15px] text-center order-last md:order-first mt-[40px] md:mt-0">
+          {/* IMPORTANT (Scoped to ServicesGraphicDesign only): The top-left image (/images/services/page.png) is cut to sit flush against the top edge of this section. Do NOT add top padding to the section or top margin to this image column on desktop. This is a special, limited rule for this section only — do not apply to other sections unless explicitly specified. */}
+          <div className="w-full md:w-7/12 px-[15px] text-center order-last md:order-none md:self-start mt-[40px] md:mt-0">
             <SharedReveal direction="down" delay={0.2}>
               <Image
                 src="/images/services/page.png"
                 alt="Graphic Design Hero"
                 width={800}
                 height={600}
-                className="mx-auto h-auto max-w-full md:mt-[-40px]"
+                className="mx-auto h-auto max-w-full"
                 sizes="(max-width: 768px) 100vw, 800px"
               />
             </SharedReveal>
           </div>
-          <div className="w-full md:w-5/12 px-[15px] order-first md:order-last">
+          <div className="w-full md:w-5/12 px-[15px] order-first md:order-none md:pt-[100px]">
             <SharedReveal direction="up" delay={0.3}>
               <h2 className="text-black text-[24px] font-[500] mb-[20px] leading-[1.3] uppercase tracking-wide">GRAPHIC DESIGN AND MARKETING SUPPORT</h2>
               <div className="mb-[20px]">
