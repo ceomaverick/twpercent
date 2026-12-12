@@ -14,9 +14,15 @@ import { PortfolioSection } from "@/data/portfolio";
 
 interface WorkCategoryGalleryProps {
   sections: PortfolioSection[];
+  useDirectSizes?: boolean;
 }
 
-const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
+const toSizedWorkPath = (src: string, size: "1140px" | "2280px") =>
+  src
+    .replace(/^(\/images\/work\/[^/]+)\//, `$1/${size}/`)
+    .replace(/\.(jpe?g|png)$/i, ".webp");
+
+const WorkCategoryGallery = ({ sections, useDirectSizes = true }: WorkCategoryGalleryProps) => {
   return (
     <>
       {sections.map((section, index) => (
@@ -37,17 +43,29 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
                   <div key={i} className={`relative w-full px-[15px] ${colW} ${col.type === "image" ? "order-[-2] md:order-none" : "order-[-1] md:order-none"}`}>
                     <SharedReveal direction="up" delay={i * 0.1} duration={0.45}>
                       {col.type === "image" && col.image && (
-                        <Image
-                          src={col.image}
-                          alt="Portfolio Image"
-                          width={800}
-                          height={600}
-                          quality={90}
-                          className="block max-w-full h-auto bg-neutral-100 animate-pulse"
-                          onLoad={(e) => e.currentTarget.classList.remove("bg-neutral-100", "animate-pulse")}
-                          style={{ height: 'auto' }}
-                          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 800px"
-                        />
+                        useDirectSizes ? (
+                          <img
+                            src={toSizedWorkPath(col.image, "1140px")}
+                            srcSet={`${toSizedWorkPath(col.image, "1140px")} 1x, ${toSizedWorkPath(col.image, "2280px")} 2x`}
+                            alt="Portfolio Image"
+                            loading="lazy"
+                            decoding="async"
+                            className="block w-full max-w-full h-auto bg-neutral-100"
+                            onLoad={(e) => e.currentTarget.classList.remove("bg-neutral-100")}
+                          />
+                        ) : (
+                          <Image
+                            src={col.image}
+                            alt="Portfolio Image"
+                            width={800}
+                            height={600}
+                            quality={90}
+                            className="block max-w-full h-auto bg-neutral-100"
+                            onLoad={(e) => e.currentTarget.classList.remove("bg-neutral-100")}
+                            style={{ height: 'auto' }}
+                            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 800px"
+                          />
+                        )
                       )}
                       {col.type === "text" && col.content && (
                         <div className={`${col.className?.includes("text-center") ? "text-center" : "text-left"} mt-8 md:mt-0`}>
@@ -122,17 +140,29 @@ const WorkCategoryGallery = ({ sections }: WorkCategoryGalleryProps) => {
                     className={`relative px-[15px] ${colW} ${mt}`}
                   >
                     <SharedReveal direction="up" delay={0.15 + (i % 4) * 0.05}>
-                      <Image
-                        src={img.src}
-                        alt="Portfolio Gallery Image"
-                        width={1200}
-                        height={800}
-                        quality={90}
-                        className="block max-w-full h-auto bg-neutral-100 animate-pulse"
-                          onLoad={(e) => e.currentTarget.classList.remove("bg-neutral-100", "animate-pulse")}
-                        style={{ height: 'auto' }}
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1200px"
-                      />
+                      {useDirectSizes ? (
+                        <img
+                          src={toSizedWorkPath(img.src, "1140px")}
+                          srcSet={`${toSizedWorkPath(img.src, "1140px")} 1x, ${toSizedWorkPath(img.src, "2280px")} 2x`}
+                          alt="Portfolio Gallery Image"
+                          loading="lazy"
+                          decoding="async"
+                          className="block w-full max-w-full h-auto bg-neutral-100"
+                          onLoad={(e) => e.currentTarget.classList.remove("bg-neutral-100")}
+                        />
+                      ) : (
+                        <Image
+                          src={img.src}
+                          alt="Portfolio Gallery Image"
+                          width={1200}
+                          height={800}
+                          quality={90}
+                          className="block max-w-full h-auto bg-neutral-100"
+                            onLoad={(e) => e.currentTarget.classList.remove("bg-neutral-100")}
+                          style={{ height: 'auto' }}
+                          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1200px"
+                        />
+                      )}
                     </SharedReveal>
                   </div>
                 );

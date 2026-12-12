@@ -9,7 +9,6 @@
 
 import { useEffect, useState, useMemo } from "react";
 import Link from "next/link";
-import { motion } from "framer-motion";
 import Particles, { ParticlesProvider } from "@tsparticles/react";
 import { loadSlim } from "@tsparticles/slim";
 import { type ISourceOptions, type Engine } from "@tsparticles/engine";
@@ -90,11 +89,13 @@ const HomeHero = () => {
   );
 
   return (
-    <motion.section 
-      initial={{ opacity: 0, y: -30 }}
-      animate={{ opacity: imageLoaded ? 1 : 0, y: imageLoaded ? 0 : -30 }}
-      transition={{ duration: 1.2, ease: "easeOut" }}
+    <section
       className="relative text-center w-full overflow-hidden pt-[56px] md:pt-[77px]"
+      style={{
+        opacity: imageLoaded ? 1 : 0,
+        transform: imageLoaded ? "translate3d(0, 0, 0)" : "translate3d(0, -30px, 0)",
+        transition: "opacity 1.2s ease-out, transform 1.2s ease-out",
+      }}
     >
       <div className="absolute inset-0 z-0">
         <Image
@@ -123,21 +124,25 @@ const HomeHero = () => {
         
         <div className="w-full">
           <div className="flex flex-col items-center justify-center py-12 md:py-0">
-            <motion.h1
-              initial={{ opacity: 0, y: 20 }}
-              animate={imageLoaded ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 1, delay: 0.8 }}
+            <h1
               className="text-[25px] md:text-[45px] text-white font-[100] mb-[30px] uppercase leading-[1.2] tracking-normal"
+              style={{
+                opacity: imageLoaded ? 1 : 0,
+                transform: imageLoaded ? "translate3d(0, 0, 0)" : "translate3d(0, 20px, 0)",
+                transition: "opacity 1s ease-out 0.8s, transform 1s ease-out 0.8s",
+              }}
             >
               <span className="eyebrow block mb-[10px]">Advertising Agency in Mumbai</span>
               Minimize effort. Maximize results. <br className="hidden md:block" /> Do more with
               TwentyPercent<sup className="text-[0.4em] align-top">™</sup>
-            </motion.h1>
+            </h1>
             
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={imageLoaded ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 1, delay: 1.2 }}
+            <div
+              style={{
+                opacity: imageLoaded ? 1 : 0,
+                transform: imageLoaded ? "translate3d(0, 0, 0)" : "translate3d(0, 20px, 0)",
+                transition: "opacity 1s ease-out 1.2s, transform 1s ease-out 1.2s",
+              }}
             >
               <Link
                 href="#pareto"
@@ -146,11 +151,11 @@ const HomeHero = () => {
               >
                 LEARN MORE
               </Link>
-            </motion.div>
+            </div>
           </div>
         </div>
       </div>
-    </motion.section>
+    </section>
   );
 };
 

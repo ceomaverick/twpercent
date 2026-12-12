@@ -8,7 +8,7 @@
 "use client";
 
 import { useMemo } from "react";
-import { motion } from "framer-motion";
+import { useInView } from "@/hooks/useInView";
 import Particles, { ParticlesProvider } from "@tsparticles/react";
 import { loadSlim } from "@tsparticles/slim";
 import { type ISourceOptions, type Engine } from "@tsparticles/engine";
@@ -39,13 +39,17 @@ const ContactHero = () => {
     []
   );
 
+  const { ref, isInView } = useInView<HTMLElement>({ once: false });
+
   return (
-    <motion.section
-      initial={{ opacity: 0, y: -20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: false }}
-      transition={{ duration: 0.8 }}
+    <section
+      ref={ref}
       className="relative text-center w-full overflow-hidden pt-[56px] md:pt-[77px]"
+      style={{
+        opacity: isInView ? 1 : 0,
+        transform: isInView ? "translate3d(0, 0, 0)" : "translate3d(0, -20px, 0)",
+        transition: "opacity 0.8s ease-out, transform 0.8s ease-out",
+      }}
     >
       <div className="absolute inset-0 z-0">
         <Image
@@ -69,21 +73,24 @@ const ContactHero = () => {
         
         <div className="w-full">
           <div className="flex flex-col items-center justify-center py-12 md:py-0">
-            <motion.h1
-              initial={{ opacity: 0, y: -50 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.5 }}
+            <h1
               className="text-[25px] md:text-[45px] text-white font-[100] mb-[30px] uppercase leading-[1.2]"
+              style={{
+                opacity: isInView ? 1 : 0,
+                transform: isInView ? "translate3d(0, 0, 0)" : "translate3d(0, -50px, 0)",
+                transition: "opacity 0.8s ease-out 0.5s, transform 0.8s ease-out 0.5s",
+              }}
             >
               <span className="eyebrow block mb-[10px]">Strategic Consultation</span>
               Start With the 20%. <br className="hidden md:block" />
               Let’s build what moves the needle.
-            </motion.h1>
-            <motion.div
-              initial={{ opacity: 0, y: 50 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false }}
-              transition={{ duration: 0.8, delay: 1 }}
+            </h1>
+            <div
+              style={{
+                opacity: isInView ? 1 : 0,
+                transform: isInView ? "translate3d(0, 0, 0)" : "translate3d(0, 50px, 0)",
+                transition: "opacity 0.8s ease-out 1s, transform 0.8s ease-out 1s",
+              }}
             >
               <a
                 href="#offices"
@@ -92,11 +99,11 @@ const ContactHero = () => {
               >
                 Our Offices
               </a>
-            </motion.div>
+            </div>
           </div>
         </div>
       </div>
-    </motion.section>
+    </section>
   );
 };
 

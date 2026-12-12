@@ -7,7 +7,6 @@
  */
 "use client";
 
-import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useState } from "react";
 import { useLoading } from "@/context/LoadingContext";
 
@@ -15,6 +14,13 @@ const SharedLoader = () => {
   const { isLoaded } = useLoading();
   const [displayPercent, setDisplayPercent] = useState(0);
   const [shouldExit, setShouldExit] = useState(false);
+  const [isRemoved, setIsRemoved] = useState(false);
+
+  useEffect(() => {
+    if (!shouldExit) return;
+    const timer = setTimeout(() => setIsRemoved(true), 800);
+    return () => clearTimeout(timer);
+  }, [shouldExit]);
 
   useEffect(() => {
     // Safety fallback: signal loaded after 5 seconds regardless
@@ -72,31 +78,27 @@ const SharedLoader = () => {
     }
   }, [isLoaded]);
 
+  if (isRemoved) return null;
+
   return (
-    <AnimatePresence>
-      {!shouldExit && (
-        <motion.div
-          initial={{ opacity: 1 }}
-          exit={{ opacity: 0 }}
-          transition={{ duration: 0.8, ease: [0.76, 0, 0.24, 1] }}
-          className="fixed inset-0 w-full h-full z-[2000] overflow-hidden bg-[#111] flex flex-col justify-center items-center"
-        >
-          <div className="relative mb-8">
-            <span className="text-white text-6xl md:text-8xl font-thin tracking-tighter tabular-nums">
-              {displayPercent}<span className="text-2xl md:text-3xl ml-1">%</span>
-            </span>
-          </div>
-          
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            className="text-[#666] text-xs uppercase tracking-[0.3em] font-light"
-          >
-            TwentyPercent Designs
-          </motion.p>
-        </motion.div>
-      )}
-    </AnimatePresence>
+    <div
+      className="fixed inset-0 w-full h-full z-[2000] overflow-hidden bg-white flex flex-col justify-center items-center"
+      style={{
+        opacity: shouldExit ? 0 : 1,
+        pointerEvents: shouldExit ? "none" : "auto",
+        transition: "opacity 0.8s cubic-bezier(0.76, 0, 0.24, 1)",
+      }}
+    >
+      <div className="relative mb-8">
+        <span className="text-black text-6xl md:text-8xl font-thin tracking-tighter tabular-nums">
+          {displayPercent}<span className="text-2xl md:text-3xl ml-1">%</span>
+        </span>
+      </div>
+
+      <p className="text-black text-xs uppercase tracking-[0.3em] font-light">
+        TwentyPercent Designs
+      </p>
+    </div>
   );
 };
 

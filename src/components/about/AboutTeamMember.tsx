@@ -8,7 +8,7 @@
 "use client";
 
 import SharedReveal from "@/components/shared/SharedReveal";
-import { motion } from "framer-motion";
+import { useInView } from "@/hooks/useInView";
 
 interface Skill {
   name: string;
@@ -42,6 +42,7 @@ const AboutTeamMember = ({
     green: "#121212",
   };
 
+  const { ref, isInView } = useInView({ once: false });
   return (
     <div className="flex flex-wrap -mx-[15px] mb-[60px] items-stretch">
       {/* Image Column */}
@@ -59,7 +60,7 @@ const AboutTeamMember = ({
           </h3>
           <p className="pb-[40px] text-[#444]">{bio}</p>
           
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-[20px]">
+          <div ref={ref} className="grid grid-cols-2 md:grid-cols-4 gap-[20px]">
             {skills.map((skill, index) => {
               const percentage = skill.value;
               const rightSideRotation = percentage <= 50 ? (percentage / 50) * 180 : 180;
@@ -73,25 +74,25 @@ const AboutTeamMember = ({
                       <div className="absolute inset-0 border-[8px] border-[#ddd] rounded-full"></div>
                       
                       <div className="absolute top-0 right-0 w-1/2 h-full overflow-hidden">
-                        <motion.div 
+                        <div 
                           className="absolute top-0 left-[-100%] w-[200%] h-full border-[8px] rounded-full border-t-transparent border-r-transparent"
-                          style={{ borderColor: `transparent transparent ${borderColor} ${borderColor}`, rotate: '-45deg' }}
-                          initial={{ rotate: -45 }}
-                          whileInView={{ rotate: -45 + rightSideRotation }}
-                          viewport={{ once: false }}
-                          transition={{ duration: 1, delay: 0.4 + index * 0.1, ease: "linear" }}
-                        ></motion.div>
+                          style={{
+                            borderColor: `transparent transparent ${borderColor} ${borderColor}`,
+                            transform: `rotate(${isInView ? -45 + rightSideRotation : -45}deg)`,
+                            transition: `transform 1s linear ${0.4 + index * 0.1}s`,
+                          }}
+                        ></div>
                       </div>
 
                       <div className="absolute top-0 left-0 w-1/2 h-full overflow-hidden">
-                        <motion.div 
+                        <div 
                           className="absolute top-0 right-[-100%] w-[200%] h-full border-[8px] rounded-full border-b-transparent border-l-transparent"
-                          style={{ borderColor: `${borderColor} ${borderColor} transparent transparent`, rotate: '-45deg' }}
-                          initial={{ rotate: -45 }}
-                          whileInView={{ rotate: -45 + leftSideRotation }}
-                          viewport={{ once: false }}
-                          transition={{ duration: 1, delay: 0.8 + index * 0.1, ease: "linear" }}
-                        ></motion.div>
+                          style={{
+                            borderColor: `${borderColor} ${borderColor} transparent transparent`,
+                            transform: `rotate(${isInView ? -45 + leftSideRotation : -45}deg)`,
+                            transition: `transform 1s linear ${0.8 + index * 0.1}s`,
+                          }}
+                        ></div>
                       </div>
 
                       <div className="relative z-20 text-[14px] font-medium">{skill.value}%</div>

@@ -123,7 +123,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
       },
       {
         introColumns: [
-          { type: "image", image: "/images/work/identity/suruchi/suruchi-milk.webp" },
+          { type: "image", image: "/images/work/identity/suruchi-milk.webp" },
           {
             type: "text",
             content: {
@@ -135,21 +135,21 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/images/work/identity/suruchi/Suruchi-bottle.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/suruchi/Suruchi-ghee.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/suruchi/Suruchi-identity.webp", className: "col-sm-12" },
-          { src: "/images/work/identity/suruchi/Suruchi-tetra.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/suruchi/Suruchi-coller.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/suruchi/Suruchi-kiosk.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/suruchi/Suruchi-person.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/suruchi/Suruchi-van.webp", className: "col-sm-12" },
+          { src: "/images/work/identity/Suruchi-bottle.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/Suruchi-ghee.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/Suruchi-identity.webp", className: "col-sm-12" },
+          { src: "/images/work/identity/Suruchi-tetra.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/Suruchi-coller.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/Suruchi-kiosk.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/Suruchi-person.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/Suruchi-van.webp", className: "col-sm-12" },
         ],
       },
       {
         introColumns: [
           {
             type: "image",
-            image: "/images/work/identity/kausthubha/01-kaushubha-logo-on-th-wall.webp",
+            image: "/images/work/identity/01-kaushubha-logo-on-th-wall.webp",
           },
           {
             type: "text",
@@ -162,19 +162,19 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/images/work/identity/kausthubha/14-kaushubha-earth-moving.webp", className: "col-sm-12" },
-          { src: "/images/work/identity/kausthubha/02-kaushubha-business-card.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/kausthubha/03-kaushubha-office-stationary.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/kausthubha/04-kaushubha-identity-cards.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/kausthubha/05-kaushubha-coffee-mugs.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/kausthubha/06-kaushubha-circket-trophy.webp", className: "col-sm-12" },
-          { src: "/images/work/identity/kausthubha/07-kaushubha-miner-clothes.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/kausthubha/08-kaushubha-corporate-dress.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/kausthubha/09-kaushubha-ceo.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/kausthubha/10-kaushubha-reception.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/kausthubha/11-kaushubha-metro-station.webp", className: "col-sm-12" },
-          { src: "/images/work/identity/kausthubha/12-kaushubha-monument.webp", className: "col-sm-6" },
-          { src: "/images/work/identity/kausthubha/13-kaushubha-site-office.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/14-kaushubha-earth-moving.webp", className: "col-sm-12" },
+          { src: "/images/work/identity/02-kaushubha-business-card.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/03-kaushubha-office-stationary.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/04-kaushubha-identity-cards.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/05-kaushubha-coffee-mugs.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/06-kaushubha-circket-trophy.webp", className: "col-sm-12" },
+          { src: "/images/work/identity/07-kaushubha-miner-clothes.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/08-kaushubha-corporate-dress.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/09-kaushubha-ceo.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/10-kaushubha-reception.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/11-kaushubha-metro-station.webp", className: "col-sm-12" },
+          { src: "/images/work/identity/12-kaushubha-monument.webp", className: "col-sm-6" },
+          { src: "/images/work/identity/13-kaushubha-site-office.webp", className: "col-sm-6" },
         ],
       },
       {

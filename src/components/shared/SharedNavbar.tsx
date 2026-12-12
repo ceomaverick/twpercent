@@ -11,7 +11,6 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Image from "next/image";
-import { motion, AnimatePresence } from "framer-motion";
 
 const SharedNavbar = () => {
   const pathname = usePathname();
@@ -127,14 +126,12 @@ const SharedNavbar = () => {
       </nav>
 
       {/* Mobile Menu */}
-      <AnimatePresence>
-        {isMenuOpen && (
-          <motion.div
-            initial={{ height: 0 }}
-            animate={{ height: "auto" }}
-            exit={{ height: 0 }}
-            className="md:hidden absolute top-[56px] left-0 w-full bg-white border-b shadow-xl overflow-hidden"
-          >
+      <div
+        className={`md:hidden absolute top-[56px] left-0 w-full bg-white border-b shadow-xl grid transition-[grid-template-rows] duration-300 ease-in-out ${
+          isMenuOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr] pointer-events-none border-b-0 shadow-none"
+        }`}
+      >
+        <div className="overflow-hidden">
             <ul className="py-6 text-center">
               {[
                 { label: "HOME", href: "/" },
@@ -148,9 +145,8 @@ const SharedNavbar = () => {
                 </li>
               ))}
             </ul>
-          </motion.div>
-        )}
-      </AnimatePresence>
+        </div>
+      </div>
     </header>
   );
 };

@@ -8,7 +8,7 @@
 "use client";
 
 import Image from "next/image";
-import { motion } from "framer-motion";
+import { useInView } from "@/hooks/useInView";
 import SharedReveal from "@/components/shared/SharedReveal";
 
 const AboutTeamLeader = () => {
@@ -19,6 +19,7 @@ const AboutTeamLeader = () => {
     { name: "MARKET LEVERAGE", value: 95, color: "bg-[#222]" },
   ];
 
+  const { ref, isInView } = useInView({ once: false });
   return (
     <section id="team-leader" className="py-[100px] bg-white overflow-hidden scroll-mt-[56px] md:scroll-mt-[77px]">
       <div className="container">
@@ -49,15 +50,15 @@ const AboutTeamLeader = () => {
                 systems grounded in technical precision and market authority.
               </p>
 
-              <div className="space-y-[10px] mt-[30px]">
+              <div ref={ref} className="space-y-[10px] mt-[30px]">
                 {skills.map((skill, index) => (
                   <div key={index} className="h-[35px] bg-[#eee] w-full relative">
-                    <motion.div
+                    <div
                       className={`h-full ${skill.color} absolute left-0 top-0 flex items-center`}
-                      initial={{ width: 0 }}
-                      whileInView={{ width: `${skill.value}%` }}
-                      viewport={{ once: false }}
-                      transition={{ duration: 1.5, ease: "easeOut", delay: 0.5 + index * 0.1 }}
+                      style={{
+                        width: isInView ? `${skill.value}%` : "0%",
+                        transition: `width 1.5s ease-out ${0.5 + index * 0.1}s`,
+                      }}
                       aria-valuenow={skill.value}
                       aria-valuemin={0}
                       aria-valuemax={100}
@@ -66,7 +67,7 @@ const AboutTeamLeader = () => {
                         <span className="font-medium">{skill.name}</span>
                         <i className="not-italic font-medium opacity-80">{skill.value}%</i>
                       </span>
-                    </motion.div>
+                    </div>
                   </div>
                 ))}
               </div>

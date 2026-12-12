@@ -10,7 +10,6 @@
 import { useState } from "react";
 import Image from "next/image";
 import SharedReveal from "@/components/shared/SharedReveal";
-import { motion, AnimatePresence } from "framer-motion";
 
 const HomeParetoSection = () => {
   const [isExpanded, setIsExpanded] = useState(false);
@@ -61,15 +60,12 @@ const HomeParetoSection = () => {
               )}
             </SharedReveal>
 
-            <AnimatePresence>
-              {isExpanded && (
-                <motion.div
-                  initial={{ opacity: 0, height: 0 }}
-                  animate={{ opacity: 1, height: "auto" }}
-                  exit={{ opacity: 0, height: 0 }}
-                  transition={{ duration: 0.5 }}
-                  className="overflow-hidden"
-                >
+            <div
+              className={`grid transition-[grid-template-rows,opacity] duration-500 ease-out ${
+                isExpanded ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0 pointer-events-none"
+              }`}
+            >
+              <div className="overflow-hidden">
                   <div className="flex flex-wrap mt-[50px] -mx-[15px]">
                     {[
                       {
@@ -95,9 +91,8 @@ const HomeParetoSection = () => {
                       </div>
                     ))}
                   </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
+              </div>
+            </div>
           </div>
         </div>
       </div>
