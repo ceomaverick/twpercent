@@ -469,10 +469,11 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           },
         ],
         gallery: [
-          { src: "/images/work/web/inaaya-gifts-01.webp", className: "col-sm-3" },
-          { src: "/images/work/web/inaaya-gifts-02.webp", className: "col-sm-3" },
-          { src: "/images/work/web/inaaya-gifts-03.webp", className: "col-sm-3" },
-          { src: "/images/work/web/inaaya-gifts-04.webp", className: "col-sm-3" },
+          { src: "/images/work/web/inaaya-gift-main.webp", className: "col-sm-12" },
+          { src: "/images/work/web/inaaya-gifts-01.webp", className: "col-sm-6" },
+          { src: "/images/work/web/inaaya-gifts-02.webp", className: "col-sm-6" },
+          { src: "/images/work/web/inaaya-gifts-03.webp", className: "col-sm-6" },
+          { src: "/images/work/web/inaaya-gifts-04.webp", className: "col-sm-6" },
         ],
       },
       {
