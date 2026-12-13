@@ -626,7 +626,15 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             },
           },
         ],
-        gallery: [{ src: "/images/work/web/iq-web-hi.png", className: "col-sm-12" }],
+        gallery: [
+          { src: "/images/work/web/iq-web-01.jpg", className: "col-sm-12" },
+          { src: "/images/work/web/iq-web-05.webp", className: "col-sm-6" },
+          { src: "/images/work/web/iq-web-02.webp", className: "col-sm-6" },
+          { src: "/images/work/web/iq-web-03.webp", className: "col-sm-6" },
+          { src: "/images/work/web/iq-web-04.webp", className: "col-sm-6" },
+          { src: "/images/work/web/iq-web-06.webp", className: "col-sm-6" },
+          { src: "/images/work/web/iq-web-07.webp", className: "col-sm-6" },
+        ],
       },
       {
         isOdd: true,

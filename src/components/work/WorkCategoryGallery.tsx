@@ -48,10 +48,13 @@ const WorkCategoryGallery = ({ sections, useDirectSizes = true }: WorkCategoryGa
                             src={toSizedWorkPath(col.image, "1140px")}
                             srcSet={`${toSizedWorkPath(col.image, "1140px")} 1x, ${toSizedWorkPath(col.image, "2280px")} 2x`}
                             alt="Portfolio Image"
-                            loading="lazy"
+                            loading="eager"
                             decoding="async"
-                            className="block w-full max-w-full h-auto bg-neutral-100"
-                            onLoad={(e) => e.currentTarget.classList.remove("bg-neutral-100")}
+                            className="block w-full max-w-full h-auto min-h-[200px] bg-neutral-100 animate-pulse"
+                            ref={(el) => {
+                              if (el?.complete) el.classList.remove("bg-neutral-100", "min-h-[200px]", "animate-pulse");
+                            }}
+                            onLoad={(e) => e.currentTarget.classList.remove("bg-neutral-100", "min-h-[200px]", "animate-pulse")}
                           />
                         ) : (
                           <Image
@@ -153,10 +156,13 @@ const WorkCategoryGallery = ({ sections, useDirectSizes = true }: WorkCategoryGa
                           src={toSizedWorkPath(img.src, "1140px")}
                           srcSet={`${toSizedWorkPath(img.src, "1140px")} 1x, ${toSizedWorkPath(img.src, "2280px")} 2x`}
                           alt="Portfolio Gallery Image"
-                          loading="lazy"
+                          loading="eager"
                           decoding="async"
-                          className="block w-full max-w-full h-auto bg-neutral-100"
-                          onLoad={(e) => e.currentTarget.classList.remove("bg-neutral-100")}
+                          className="block w-full max-w-full h-auto min-h-[200px] bg-neutral-100 animate-pulse"
+                          ref={(el) => {
+                            if (el?.complete) el.classList.remove("bg-neutral-100", "min-h-[200px]", "animate-pulse");
+                          }}
+                          onLoad={(e) => e.currentTarget.classList.remove("bg-neutral-100", "min-h-[200px]", "animate-pulse")}
                         />
                       ) : (
                         <Image

@@ -67,7 +67,11 @@ const SharedFooter = () => {
                   { label: "Contact", href: "/contact" },
                 ].map((link) => (
                   <li key={link.href} className="py-[6px]">
-                    <Link href={link.href} className="text-[#444] font-[400] text-[15px] hover:text-black transition-colors">
+                    <Link href={link.href} className="group inline-flex items-center gap-2 text-[#444] font-[400] text-[15px] hover:text-black transition-colors">
+                      <svg className="w-3 h-3 text-[#999] group-hover:text-black transition-all duration-200 group-hover:translate-x-[3px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                      </svg>
                       {link.label}
                     </Link>
                   </li>
@@ -87,7 +91,11 @@ const SharedFooter = () => {
                   { label: "Exploits", href: "/work/exploits" },
                 ].map((work) => (
                   <li key={work.href} className="py-[6px]">
-                    <Link href={work.href} className="text-[#444] font-[400] text-[15px] hover:text-black transition-colors">
+                    <Link href={work.href} className="group inline-flex items-center gap-2 text-[#444] font-[400] text-[15px] hover:text-black transition-colors">
+                      <svg className="w-3 h-3 text-[#999] group-hover:text-black transition-all duration-200 group-hover:translate-x-[3px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                      </svg>
                       {work.label}
                     </Link>
                   </li>
