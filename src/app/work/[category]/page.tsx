@@ -14,7 +14,7 @@ const heroBackgrounds: Record<string, string> = {
   "print-bg": "/images/backgrounds/reading.jpg",
   "web-bg": "/images/backgrounds/laptop.jpg",
   "exploit-bg": "/images/backgrounds/exp-bg.jpg",
-  "social-bg": "/images/backgrounds/contact-bg-optimised.jpg",
+  "social-bg": "/images/backgrounds/shared-contact-bg.webp",
 };
 
 export async function generateStaticParams() {

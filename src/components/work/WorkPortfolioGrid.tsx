@@ -32,25 +32,32 @@ const WorkPortfolioGrid = () => {
       isReversed: false,
     },
     {
+      title: "UI / UX DESIGN",
+      description: "Mobile interfaces, app iconography, and user flows.",
+      imageSrc: "/images/work/uiux.jpg",
+      href: "/work/uiux",
+      isReversed: true,
+    },
+    {
       title: "PRINT MAINSTREAM",
       description: "Editorial, packaging, and campaign print.",
       imageSrc: "/images/work/print.jpg",
       href: "/work/print",
-      isReversed: true,
+      isReversed: false,
     },
     {
       title: "MARKETING COLLATERAL",
       description: "Sales decks and brand touchpoints.",
       imageSrc: "/images/work/collateral.jpg",
       href: "/work/collateral",
-      isReversed: false,
+      isReversed: true,
     },
     {
       title: "CREATIVE EXPLOITS",
       description: "Bold concepts and visual storytelling.",
       imageSrc: "/images/work/exploit.jpg",
       href: "/work/exploits",
-      isReversed: true,
+      isReversed: false,
     },
   ];
 

@@ -32,7 +32,7 @@ const ServicesDigitalDesign = () => {
           <div className="w-full md:w-8/12 px-[15px] text-center">
             <SharedReveal direction="down" delay={0.3}>
               <Image
-                src="/images/services/hero.png"
+                src="/images/services/services-digital-design-showcase.webp"
                 alt="Digital Marketing Hero"
                 width={800}
                 height={600}

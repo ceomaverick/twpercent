@@ -27,6 +27,7 @@ const SharedFloatingNav = () => {
     { name: "Identity", href: "/work/logo" },
     { name: "Brochures", href: "/work/brochure" },
     { name: "Web", href: "/work/websites" },
+    { name: "UI/UX", href: "/work/uiux" },
     { name: "Print", href: "/work/print" },
     { name: "Collateral", href: "/work/collateral" },
     { name: "Exploits", href: "/work/exploits" },

@@ -409,7 +409,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             type: "text",
             className: "col-sm-6",
             content: {
-              client: "The Vedas",
+              client: "Vedsmriti Foundation",
               project: "Web Design, Editorial Architecture & Multilingual UX",
             },
           },
@@ -418,7 +418,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             className: "col-sm-6",
             content: {
               details:
-                "Eternal Wisdom, Distilled for Modern Minds. For The Vedas digital knowledge repository, we structured thousands of ancient Sanskrit verses across the Rigveda, Samaveda, Yajurveda, and Atharvaveda—alongside their four textual layers (Samhita, Brahmana, Aranyaka, and Upanishad)—into an approachable editorial experience. Set against a warm parchment-and-saffron palette, the interface pairs book-by-book summaries and curiosity-led discovery with bilingual English and Marathi support.",
+                "Ancient Wisdom, Reimagined for Fast-Paced Minds. For Vedsmriti Foundation, we set out to make the Vedas approachable for modern readers who don’t have hours to spare—without losing the sacred, magical aura of the original texts. Available in English and Marathi, the experience pairs quick summaries and captivating stories with interactive Veda discovery and soothing ambient music, turning what often feels like a dense study book into an immersive, unforgettable journey.",
             },
           },
         ],
@@ -464,7 +464,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
             className: "col-sm-6",
             content: {
               details:
-                "Corporate Gifting, Elevated with Purpose. For Inaaya Gifts—a brand built by women, for women—we crafted a refined, editorial web experience centered around a signature teal-and-ivory palette. Designed to move beyond generic corporate giveaways, the platform showcases curated jewelry, skincare, and wellness hampers with effortless inquiry flows, custom branding options, and pan-India bulk delivery clarity.",
+                "Determined to break away from cluttered, dated gifting websites, Inaaya Gifts wanted a refreshing digital presence on par with modern European brands. Set in a refined turquoise-and-silver palette, the site pairs an accessible, effortless UI with strong visual messaging—positioning the brand as an elevated, luxury-forward destination.",
             },
           },
         ],
@@ -865,6 +865,30 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           { src: "/images/work/print/doon1.jpg", className: "col-sm-6" },
         ],
       },
+      {
+        isOdd: true,
+        introColumns: [
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              client: "Orbit Corporation Ltd",
+              project: "Corporate Financial Results Print Campaign",
+            },
+          },
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              details:
+                "Reframing the Slowdown. For Orbit Corporation Ltd, we turned a routine quarterly financial results announcement into a bold statement of confidence. Built around the classic half-full glass visual and the headline 'Some see a downturn. We see an opportunity.', the print ad communicated resilience and operational discipline in a cautious market.",
+            },
+          },
+        ],
+        gallery: [
+          { src: "/images/work/print/orbit-ad.webp", className: "col-md-6" },
+        ],
+      },
     ],
   },
   collateral: {
@@ -1036,6 +1060,42 @@ export const portfolioData: Record<string, PortfolioCategory> = {
         gallery: [
           { src: "/images/work/exploits/parker-bulwer-lytton.webp", className: "col-sm-6" },
           { src: "/images/work/exploits/parker-blank-paper.webp", className: "col-sm-6" },
+        ],
+      },
+    ],
+  },
+  uiux: {
+    title: "UI / UX",
+    heroClass: "web-bg",
+    sections: [
+      {
+        introColumns: [
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              client: "HotelInsight",
+              project: "Mobile App UI/UX & Iconography",
+            },
+          },
+          {
+            type: "text",
+            className: "col-sm-6",
+            content: {
+              details:
+                "Clarity at Every Touchpoint. For HotelInsight, we crafted a clean, high-contrast mobile interface and scalable app icon system. By pairing crisp geometric iconography across every iOS and Android resolution with frictionless authentication flows in both light and brand-blue themes, the product delivers effortless usability from the very first tap.",
+            },
+          },
+        ],
+        gallery: [
+          { src: "/images/work/uiux/hotelinsight-00.webp", className: "col-sm-12" },
+          { src: "/images/work/uiux/hotelinsight-01.jpg", className: "col-sm-6" },
+          { src: "/images/work/uiux/hotelinsight-02.jpg", className: "col-sm-6" },
+          { src: "/images/work/uiux/hotelinsight-03.png", className: "col-sm-6" },
+          { src: "/images/work/uiux/hotelinsight-05.png", className: "col-sm-6" },
+          { src: "/images/work/uiux/hotelinsight-04.png", className: "col-sm-12" },
+          { src: "/images/work/uiux/hotelinsight-06.webp", className: "col-sm-6" },
+          { src: "/images/work/uiux/hotelinsight-07.webp", className: "col-sm-6" },
         ],
       },
     ],

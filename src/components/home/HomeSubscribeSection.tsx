@@ -11,7 +11,7 @@ import SharedReveal from "@/components/shared/SharedReveal";
 
 const HomeSubscribeSection = () => {
   return (
-    <section className="relative bg-[#111] bg-[url('/images/backgrounds/contact-bg-optimised.jpg')] bg-cover bg-center text-white py-[60px] pb-[40px] overflow-hidden">
+    <section className="relative bg-[#111] bg-[url('/images/backgrounds/shared-contact-bg.webp')] bg-cover bg-center text-white py-[60px] pb-[40px] overflow-hidden">
       <div className="absolute inset-0 bg-black/40 z-0"></div>
 
       <div className="container relative z-10">

@@ -129,7 +129,9 @@ const WorkCategoryGallery = ({ sections, useDirectSizes = true }: WorkCategoryGa
                 const isMobileLeadImage = !hasIntroImage && i === 0;
                 
                 let colW = "md:w-1/2";
-                if (isSingleImage || img.className?.includes("col-sm-12")) {
+                if (img.className?.includes("col-md-6")) {
+                  colW = "w-full md:w-1/2";
+                } else if (isSingleImage || img.className?.includes("col-sm-12")) {
                   colW = "w-full";
                 } else if (img.className?.includes("col-sm-4")) {
                   colW = "md:w-1/3";

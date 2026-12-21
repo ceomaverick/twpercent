@@ -18,7 +18,7 @@ const ServicesGraphicDesign = () => {
           <div className="w-full md:w-7/12 px-[15px] text-center order-last md:order-none md:self-start mt-[40px] md:mt-0">
             <SharedReveal direction="down" delay={0.2}>
               <Image
-                src="/images/services/page.png"
+                src="/images/services/services-graphic-design-showcase.webp"
                 alt="Graphic Design Hero"
                 width={800}
                 height={600}
