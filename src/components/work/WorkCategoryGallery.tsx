@@ -50,7 +50,7 @@ const WorkCategoryGallery = ({ sections, useDirectSizes = true }: WorkCategoryGa
                             alt="Portfolio Image"
                             loading="eager"
                             decoding="async"
-                            className="block w-full max-w-full h-auto min-h-[200px] bg-neutral-100 animate-pulse"
+                            className={`block w-full max-w-full h-auto min-h-[200px] bg-neutral-100 animate-pulse ${col.className?.includes("border") ? "border border-neutral-100" : ""}`}
                             ref={(el) => {
                               if (el?.complete) el.classList.remove("bg-neutral-100", "min-h-[200px]", "animate-pulse");
                             }}
@@ -160,7 +160,7 @@ const WorkCategoryGallery = ({ sections, useDirectSizes = true }: WorkCategoryGa
                           alt="Portfolio Gallery Image"
                           loading="eager"
                           decoding="async"
-                          className="block w-full max-w-full h-auto min-h-[200px] bg-neutral-100 animate-pulse"
+                          className={`block w-full max-w-full h-auto min-h-[200px] bg-neutral-100 animate-pulse ${img.className?.includes("border") ? "border border-neutral-100" : ""}`}
                           ref={(el) => {
                             if (el?.complete) el.classList.remove("bg-neutral-100", "min-h-[200px]", "animate-pulse");
                           }}

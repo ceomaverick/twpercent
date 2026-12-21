@@ -16,10 +16,11 @@ interface WorkCategoryHeroProps {
 const WorkCategoryHero = ({ title, heroBg }: WorkCategoryHeroProps) => {
   return (
     <section 
-      className="min-h-[200px] md:min-h-[400px] w-full text-center flex items-center justify-center pt-[56px] md:pt-[77px] bg-no-repeat bg-center bg-cover overflow-x-hidden"
+      className="relative min-h-[200px] md:min-h-[400px] w-full text-center flex items-center justify-center pt-[56px] md:pt-[77px] bg-no-repeat bg-center bg-cover overflow-x-hidden"
       style={{ backgroundImage: heroBg ? `url(${heroBg})` : 'none' }}
     >
-      <div className="container">
+      <div className="absolute inset-0 bg-black/65 pointer-events-none" aria-hidden="true" />
+      <div className="container relative z-10">
         <div className="flex flex-wrap -mx-[15px]">
           <div className="w-full px-[15px]">
             <div className="flex items-center justify-center w-full h-full">

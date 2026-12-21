@@ -1066,7 +1066,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
   },
   uiux: {
     title: "UI / UX",
-    heroClass: "web-bg",
+    heroClass: "uiux-bg",
     sections: [
       {
         introColumns: [
@@ -1096,6 +1096,7 @@ export const portfolioData: Record<string, PortfolioCategory> = {
           { src: "/images/work/uiux/hotelinsight-04.png", className: "col-sm-12" },
           { src: "/images/work/uiux/hotelinsight-06.webp", className: "col-sm-6" },
           { src: "/images/work/uiux/hotelinsight-07.webp", className: "col-sm-6" },
+          { src: "/images/work/uiux/hotelinsight-08.webp", className: "col-sm-12 border" },
         ],
       },
     ],
