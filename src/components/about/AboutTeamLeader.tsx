@@ -26,7 +26,7 @@ const AboutTeamLeader = () => {
         <SharedReveal direction="up" delay={0.2} className="flex flex-wrap -mx-[15px] items-center">
           <div className="w-full md:w-5/12 px-[15px] mb-[60px] md:mb-0">
             <div className="relative min-h-[420px] md:mr-[25px] shadow-sm bg-[#f7f7f7]">
-              <Image
+              <Image quality={95}
                 src="/images/team/avi.jpg"
                 alt="Avinash Deshmukh"
                 fill

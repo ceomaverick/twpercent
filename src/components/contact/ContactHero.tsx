@@ -52,7 +52,7 @@ const ContactHero = () => {
       }}
     >
       <div className="absolute inset-0 z-0">
-        <Image
+        <Image quality={95}
           src="/images/backgrounds/contact-bg.webp"
           alt="Contact - TwentyPercent Designs"
           fill

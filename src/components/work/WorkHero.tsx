@@ -52,7 +52,7 @@ const WorkHero = () => {
       }}
     >
       <div className="absolute inset-0 z-0">
-        <Image
+        <Image quality={95}
           src="/images/backgrounds/work-bg.webp"
           alt="Portfolio - TwentyPercent Designs"
           fill

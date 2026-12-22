@@ -20,12 +20,13 @@ const HomeParetoSection = () => {
         <div className="flex flex-col items-center">
           <div className="w-full">
             <SharedReveal direction="down" delay={0.2} className="flex flex-col items-center">
-              <Image
+              <Image quality={95}
                 src="/icons/twenty-nav-logo.svg"
                 alt="TwentyPercent Logo"
                 width={200}
                 height={50}
                 className="inline-block w-[200px] h-auto"
+                style={{ height: "auto" }}
                 decoding="async"
               />
               <h2 className="text-black text-[24px] font-[500] uppercase leading-[1.3] mt-[3rem]">

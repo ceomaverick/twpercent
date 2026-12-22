@@ -31,7 +31,7 @@ const WorkPortfolioItem = ({
       {/* Image Column */}
       <div className={`w-full md:w-8/12 px-[15px] mb-[20px] md:mb-0 ${isReversed ? "md:order-first" : "md:order-last"}`}>
         <div className="relative h-[300px] md:h-[500px] overflow-hidden group cursor-pointer bg-black">
-          <Image
+          <Image quality={95}
             src={imageSrc}
             alt={title}
             fill
@@ -45,7 +45,7 @@ const WorkPortfolioItem = ({
             className="absolute inset-0 z-20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500"
           >
             <div className="relative w-20 h-20 md:w-24 md:h-24">
-              <Image
+              <Image quality={95}
                 src="/icons/circle.svg"
                 alt="View Project"
                 fill

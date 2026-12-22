@@ -16,7 +16,7 @@ const SharedFooter = () => {
           <div className="grid grid-cols-2 md:grid-cols-[3fr_3fr_2fr_2fr] gap-8">
             {/* Logo and Copyright */}
             <div className="col-span-2 md:col-span-1 text-center md:text-left">
-              <Image
+              <Image quality={95}
                 src="/icons/twenty-nav-logo.svg"
                 alt="TwentyPercent Logo"
                 width={170}

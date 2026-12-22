@@ -31,12 +31,13 @@ const ServicesBranding = () => {
           </div>
           <div className="w-full md:w-8/12 px-[15px] text-center">
             <SharedReveal direction="up" delay={0.3}>
-              <Image
+              <Image quality={95}
                 src="/images/services/services-branding-showcase.webp"
                 alt="Branding Analysis Hero"
                 width={750}
                 height={500}
                 className="mx-auto h-auto max-w-full"
+                style={{ width: "auto", height: "auto" }}
               />
             </SharedReveal>
           </div>

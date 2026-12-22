@@ -52,7 +52,7 @@ const ServicesHero = () => {
       }}
     >
       <div className="absolute inset-0 z-0">
-        <Image
+        <Image quality={95}
           src="/images/backgrounds/services-dark-bg-optimised.webp"
           alt="Services - TwentyPercent Designs"
           fill

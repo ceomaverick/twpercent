@@ -8,6 +8,7 @@
  * @props sections: PortfolioSection[]
  */
 
+import { useState, useCallback } from "react";
 import Image from "next/image";
 import SharedReveal from "@/components/shared/SharedReveal";
 import { PortfolioSection } from "@/data/portfolio";
@@ -21,6 +22,98 @@ const toSizedWorkPath = (src: string, size: "1140px" | "2280px") =>
   src
     .replace(/^(\/images\/work\/[^/]+)\//, `$1/${size}/`)
     .replace(/\.(jpe?g|png)$/i, ".webp");
+
+interface PortfolioImageProps {
+  src: string;
+  alt: string;
+  eager?: boolean;
+  hasBorder?: boolean;
+}
+
+/** Renders a portfolio image with a non-blinking loading indicator, smooth fade-in, and retry on error. */
+const PortfolioImage = ({ src, alt, eager = false, hasBorder = false }: PortfolioImageProps) => {
+  const [status, setStatus] = useState<"loading" | "loaded" | "error">("loading");
+  const [retryCount, setRetryCount] = useState(0);
+
+  const imgRef = useCallback((el: HTMLImageElement | null) => {
+    if (el && el.complete && el.naturalWidth > 0) {
+      setStatus("loaded");
+    }
+  }, []);
+
+  const handleRetry = () => {
+    setStatus("loading");
+    setRetryCount((c) => c + 1);
+  };
+
+  const src1x = toSizedWorkPath(src, "1140px");
+  const src2x = toSizedWorkPath(src, "2280px");
+
+  return (
+    <div
+      className={`relative w-full overflow-hidden ${
+        status !== "loaded" ? "min-h-[220px] bg-neutral-100" : ""
+      } ${hasBorder ? "border border-neutral-100" : ""}`}
+    >
+      {status === "loading" && (
+        <div
+          className="absolute inset-0 flex flex-col items-center justify-center gap-2 text-neutral-500 select-none"
+          aria-live="polite"
+        >
+          <svg
+            className="w-5 h-5 animate-spin text-neutral-400"
+            viewBox="0 0 24 24"
+            fill="none"
+            aria-hidden="true"
+          >
+            <circle
+              className="opacity-25"
+              cx="12"
+              cy="12"
+              r="10"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            />
+            <path
+              className="opacity-75"
+              fill="currentColor"
+              d="M4 12a8 8 0 018-8v2.5a5.5 5.5 0 00-5.5 5.5H4z"
+            />
+          </svg>
+          <span className="text-xs tracking-wide uppercase">Loading image...</span>
+        </div>
+      )}
+
+      {status === "error" && (
+        <div className="absolute inset-0 flex flex-col items-center justify-center gap-2.5 text-neutral-500 px-4 text-center">
+          <span className="text-xs tracking-wide uppercase">Failed to load image</span>
+          <button
+            type="button"
+            onClick={handleRetry}
+            className="px-3 py-1 text-xs uppercase tracking-wider border border-neutral-300 text-neutral-700 hover:bg-neutral-200 transition-colors cursor-pointer"
+          >
+            Retry
+          </button>
+        </div>
+      )}
+
+      <img
+        key={retryCount}
+        ref={imgRef}
+        src={src1x}
+        srcSet={`${src1x} 1x, ${src2x} 2x`}
+        alt={alt}
+        loading={eager ? "eager" : "lazy"}
+        decoding="async"
+        onLoad={() => setStatus("loaded")}
+        onError={() => setStatus("error")}
+        className={`block w-full max-w-full h-auto transition-opacity duration-300 ${
+          status === "loaded" ? "opacity-100" : "opacity-0"
+        }`}
+      />
+    </div>
+  );
+};
 
 const WorkCategoryGallery = ({ sections, useDirectSizes = true }: WorkCategoryGalleryProps) => {
   return (
@@ -44,17 +137,11 @@ const WorkCategoryGallery = ({ sections, useDirectSizes = true }: WorkCategoryGa
                     <SharedReveal direction="up" delay={i * 0.1} duration={0.45}>
                       {col.type === "image" && col.image && (
                         useDirectSizes ? (
-                          <img
-                            src={toSizedWorkPath(col.image, "1140px")}
-                            srcSet={`${toSizedWorkPath(col.image, "1140px")} 1x, ${toSizedWorkPath(col.image, "2280px")} 2x`}
+                          <PortfolioImage
+                            src={col.image}
                             alt="Portfolio Image"
-                            loading="eager"
-                            decoding="async"
-                            className={`block w-full max-w-full h-auto min-h-[200px] bg-neutral-100 animate-pulse ${col.className?.includes("border") ? "border border-neutral-100" : ""}`}
-                            ref={(el) => {
-                              if (el?.complete) el.classList.remove("bg-neutral-100", "min-h-[200px]", "animate-pulse");
-                            }}
-                            onLoad={(e) => e.currentTarget.classList.remove("bg-neutral-100", "min-h-[200px]", "animate-pulse")}
+                            eager={index === 0}
+                            hasBorder={Boolean(col.className?.includes("border"))}
                           />
                         ) : (
                           <Image
@@ -62,7 +149,7 @@ const WorkCategoryGallery = ({ sections, useDirectSizes = true }: WorkCategoryGa
                             alt="Portfolio Image"
                             width={800}
                             height={600}
-                            quality={90}
+                            quality={95}
                             className="block max-w-full h-auto bg-neutral-100"
                             onLoad={(e) => e.currentTarget.classList.remove("bg-neutral-100")}
                             style={{ height: 'auto' }}
@@ -154,17 +241,11 @@ const WorkCategoryGallery = ({ sections, useDirectSizes = true }: WorkCategoryGa
                   >
                     <SharedReveal direction="up" delay={0.15 + (i % 4) * 0.05}>
                       {useDirectSizes ? (
-                        <img
-                          src={toSizedWorkPath(img.src, "1140px")}
-                          srcSet={`${toSizedWorkPath(img.src, "1140px")} 1x, ${toSizedWorkPath(img.src, "2280px")} 2x`}
+                        <PortfolioImage
+                          src={img.src}
                           alt="Portfolio Gallery Image"
-                          loading="eager"
-                          decoding="async"
-                          className={`block w-full max-w-full h-auto min-h-[200px] bg-neutral-100 animate-pulse ${img.className?.includes("border") ? "border border-neutral-100" : ""}`}
-                          ref={(el) => {
-                            if (el?.complete) el.classList.remove("bg-neutral-100", "min-h-[200px]", "animate-pulse");
-                          }}
-                          onLoad={(e) => e.currentTarget.classList.remove("bg-neutral-100", "min-h-[200px]", "animate-pulse")}
+                          eager={index === 0 && i === 0}
+                          hasBorder={Boolean(img.className?.includes("border"))}
                         />
                       ) : (
                         <Image
@@ -172,7 +253,7 @@ const WorkCategoryGallery = ({ sections, useDirectSizes = true }: WorkCategoryGa
                           alt="Portfolio Gallery Image"
                           width={1200}
                           height={800}
-                          quality={90}
+                          quality={95}
                           className="block max-w-full h-auto bg-neutral-100"
                             onLoad={(e) => e.currentTarget.classList.remove("bg-neutral-100")}
                           style={{ height: 'auto' }}
@@ -191,7 +272,7 @@ const WorkCategoryGallery = ({ sections, useDirectSizes = true }: WorkCategoryGa
                     {section.icons.map((icon, i) => (
                       <div key={i} className="w-full md:w-1/3 px-[15px] text-center mb-10">
                         <SharedReveal direction="up" delay={0.2 + i * 0.1}>
-                          <Image
+                          <Image quality={95}
                             src={icon.src}
                             alt={icon.label}
                             width={100}

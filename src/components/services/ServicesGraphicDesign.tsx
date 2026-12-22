@@ -17,7 +17,7 @@ const ServicesGraphicDesign = () => {
           {/* IMPORTANT (Scoped to ServicesGraphicDesign only): The top-left image (/images/services/page.png) is cut to sit flush against the top edge of this section. Do NOT add top padding to the section or top margin to this image column on desktop. This is a special, limited rule for this section only — do not apply to other sections unless explicitly specified. */}
           <div className="w-full md:w-7/12 px-[15px] text-center order-last md:order-none md:self-start mt-[40px] md:mt-0">
             <SharedReveal direction="down" delay={0.2}>
-              <Image
+              <Image quality={95}
                 src="/images/services/services-graphic-design-showcase.webp"
                 alt="Graphic Design Hero"
                 width={800}

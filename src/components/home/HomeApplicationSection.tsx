@@ -85,13 +85,13 @@ const HomeApplicationSection = () => {
                   <div key={index} className="text-center group">
                     <Link href={service.href} className="block">
                       <div className="mx-auto transition-transform duration-300 group-hover:scale-110 flex items-center justify-center h-[32px]">
-                        <Image
+                        <Image quality={95}
                           src={service.icon}
                           alt={service.title}
                           width={service.width}
                           height={service.height}
                           className="object-contain"
-                          style={{ height: 'auto' }}
+                          style={{ width: "auto", height: "auto" }}
                           decoding="async"
                         />
                       </div>

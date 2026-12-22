@@ -41,7 +41,7 @@ const ContactForm = () => {
           <div className="w-full md:w-5/12 md:ml-[16.666%] flex items-center justify-center">
             <SharedReveal direction="down" delay={0.4} className="w-full">
               <div className="relative w-full mx-auto">
-                <Image 
+                <Image quality={95} 
                   src="/images/contact/phone.webp" 
                   alt="Contact Us" 
                   width={800}
