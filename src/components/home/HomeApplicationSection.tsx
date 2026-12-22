@@ -42,14 +42,14 @@ const HomeApplicationSection = () => {
       href: "/services",
     },
     {
-      title: "CORPORATE IDENTITY & LOGO DESIGN",
+      title: "Brand Identity and Logo",
       icon: "/icons/anchor-optimised.png",
       width: 26,
       height: 32,
       href: "/services",
     },
     {
-      title: "FLOOR PLAN DRAWINGS",
+      title: "FLOOR PLANs",
       icon: "/icons/crop-optimised.png",
       width: 32,
       height: 32,

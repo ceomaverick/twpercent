@@ -2,6 +2,7 @@ import HomeHero from "@/components/home/HomeHero";
 import HomeAgencyIntroduction from "@/components/home/HomeAgencyIntroduction";
 import HomeParetoSection from "@/components/home/HomeParetoSection";
 import HomeApplicationSection from "@/components/home/HomeApplicationSection";
+import HomeWorkStrip from "@/components/home/HomeWorkStrip";
 import HomeSubscribeSection from "@/components/home/HomeSubscribeSection";
 import HomePitchSection from "@/components/home/HomePitchSection";
 import { Metadata } from "next";
@@ -23,6 +24,7 @@ export default function Home() {
       <HomeAgencyIntroduction />
       <HomeParetoSection />
       <HomeApplicationSection />
+      <HomeWorkStrip />
       <HomeSubscribeSection />
       <HomePitchSection />
     </main>
